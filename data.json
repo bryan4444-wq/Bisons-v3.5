@@ -1,5 +1,5 @@
 {
-  "checkpoint": "2027-01-18T09:32:00-06:00",
+  "checkpoint": "2027-01-25T08:00:00-06:00",
   "team": "Oklahoma City Bisons",
   "record": {
     "wins": 8,
@@ -223,36 +223,12 @@
   ],
   "player_transactions_after_acquisition": [
     {
-      "player": "DK Metcalf",
-      "position": "WR",
-      "ovr": 82,
-      "development": "Star",
-      "term": "2 years",
-      "base_value": "$12.50M"
-    },
-    {
       "player": "Germaine Pratt",
       "position": "WILL",
       "ovr": 76,
       "development": "Normal",
       "term": "1 year",
       "base_value": "$3.90M"
-    },
-    {
-      "player": "Marquise Brown",
-      "position": "WR",
-      "ovr": 75,
-      "development": "Normal",
-      "term": "3 years",
-      "base_value": "$10.80M"
-    },
-    {
-      "player": "Ryan Neuzil",
-      "position": "C",
-      "ovr": 77,
-      "development": "Star",
-      "term": "3 years",
-      "base_value": "$17.73M"
     }
   ],
   "league_signings": [
@@ -486,9 +462,14 @@
     "current_team": "Oklahoma City Bisons",
     "long_term_status": "Under evaluation; no extension or trade agreed"
   },
-  "roster_status": "End-of-2026 roster; full roster, cap and draft inventory pending reconciliation",
+  "roster_status": "Partial roster after eight reported trade agreements; implementation pending reconciliation",
   "original_2027_first_round_pick_holder": "New York Jets",
   "news": [
+    {
+      "date": "2027-01-25",
+      "title": "The Great Reset: Inside the Bisons' Radical Eight-Trade Rebuild",
+      "url": "great-reset.html"
+    },
     {
       "date": "2027-01-18",
       "title": "Oklahoma City enters its inaugural offseason",
@@ -551,7 +532,7 @@
     },
     {
       "date": "2026-11-27",
-      "title": "Colts add four free agents",
+      "title": "Colts reach agreement with Germaine Pratt",
       "url": "signings.html"
     },
     {
@@ -583,7 +564,7 @@
       "assets/midnight.png"
     ]
   },
-  "first_round_pick_ambition": "Publicly stated; no pick acquired",
+  "first_round_pick_ambition": "Reported acquired #2, #11, #22",
   "farewell": {
     "tribute_completed": true,
     "documentary_status": "in production",
@@ -591,7 +572,7 @@
     "physical_and_memorabilia_proceeds": "local communities and partnered charities",
     "postgame_access_hours": 2
   },
-  "phase": "2027 offseason opening · postseason evaluation",
+  "phase": "2027 offseason · free agency opening",
   "final_2026_statistics": {
     "passing": {
       "columns": [
@@ -708,22 +689,6 @@
           "2"
         ],
         [
-          "Marquise Brown",
-          "3",
-          "16",
-          "5.3",
-          "0",
-          "0"
-        ],
-        [
-          "DK Metcalf",
-          "2",
-          "15",
-          "7.5",
-          "0",
-          "1"
-        ],
-        [
           "Tyler Warren",
           "4",
           "9",
@@ -744,27 +709,11 @@
       ],
       "rows": [
         [
-          "DK Metcalf",
-          "63",
-          "853",
-          "13.5",
-          "5",
-          "2"
-        ],
-        [
           "Tyler Warren",
           "60",
           "551",
           "9.2",
           "5",
-          "2"
-        ],
-        [
-          "Marquise Brown",
-          "22",
-          "309",
-          "14.0",
-          "2",
           "2"
         ],
         [
@@ -848,13 +797,6 @@
           "71",
           "2",
           "363"
-        ],
-        [
-          "Ryan Neuzil",
-          "RT",
-          "55",
-          "3",
-          "415"
         ],
         [
           "Bernhard Raimann",
@@ -1047,9 +989,9 @@
         [
           "Laiatu Latu",
           "LEDG",
-          "43",
-          "8",
-          "7.5",
+          "22",
+          "1",
+          "3",
           "1",
           "0",
           "0",
@@ -1069,9 +1011,9 @@
         [
           "JT Tuimoloau",
           "REDG",
-          "35",
+          "26",
           "3",
-          "5",
+          "2.5",
           "2",
           "0",
           "0",
@@ -1230,10 +1172,143 @@
     "richardson_rushing_td": 1,
     "kicker": null
   },
-  "website_release": "3.5.0",
+  "website_release": "3.5.1",
   "current_regular_season_record": {
     "wins": 0,
     "losses": 0
   },
-  "confirmed_2027_offseason_transactions": []
+  "confirmed_2027_offseason_transactions": [],
+  "reported_2027_trade_agreements": [
+    {
+      "partner": "Miami",
+      "receives": "#2 overall",
+      "sends": "Anthony Richardson; #46; 2028 OKC R2"
+    },
+    {
+      "partner": "Seattle",
+      "receives": "#22 overall",
+      "sends": "Laiatu Latu; Arden Key"
+    },
+    {
+      "partner": "Las Vegas",
+      "receives": "Ashton Jeanty; Jack Bech; #11; #44; 2028 LV R1 and R2",
+      "sends": "Jonathan Taylor; Sauce Gardner; 2028 OKC R5"
+    },
+    {
+      "partner": "Seattle",
+      "receives": "Nehemiah Pritchett; Beau Stephens; 2028 SEA R3",
+      "sends": "Alec Pierce; 2028 OKC R7"
+    },
+    {
+      "partner": "Miami",
+      "receives": "De’Von Achane; Malik Willis",
+      "sends": "#86 (via Seattle)"
+    },
+    {
+      "partner": "Philadelphia",
+      "receives": "Cooper DeJean",
+      "sends": "Charvarius Ward; #128"
+    },
+    {
+      "partner": "Green Bay",
+      "receives": "Evan Williams; 2028 GB R7",
+      "sends": "Camryn Bynum; #141; 2028 OKC R6"
+    },
+    {
+      "partner": "Philadelphia",
+      "receives": "Nolan Smith Jr.",
+      "sends": "JT Tuimoloau; 2029 OKC R4"
+    }
+  ],
+  "reported_2027_extensions": [
+    {
+      "player": "Cooper DeJean",
+      "years": 4,
+      "base_m": 80,
+      "guaranteed_m": 44,
+      "aav_m": 20
+    },
+    {
+      "player": "Evan Williams",
+      "years": 5,
+      "base_m": 100,
+      "guaranteed_m": 62,
+      "aav_m": 20
+    },
+    {
+      "player": "Nolan Smith Jr.",
+      "years": 4,
+      "base_m": 88,
+      "guaranteed_m": 52,
+      "aav_m": 22
+    }
+  ],
+  "incoming_players": [
+    {
+      "player": "Malik Willis",
+      "position": "QB",
+      "age": 28,
+      "ovr": 72
+    },
+    {
+      "player": "De’Von Achane",
+      "position": "HB",
+      "age": 25,
+      "ovr": 85
+    },
+    {
+      "player": "Ashton Jeanty",
+      "position": "HB",
+      "age": 23,
+      "ovr": 82
+    },
+    {
+      "player": "Jack Bech",
+      "position": "WR",
+      "age": 24,
+      "ovr": 73
+    },
+    {
+      "player": "Beau Stephens",
+      "position": "LG",
+      "age": 24,
+      "ovr": 70
+    },
+    {
+      "player": "Cooper DeJean",
+      "position": "CB",
+      "age": 24,
+      "ovr": 84
+    },
+    {
+      "player": "Evan Williams",
+      "position": "FS",
+      "age": 26,
+      "ovr": 87
+    },
+    {
+      "player": "Nolan Smith Jr.",
+      "position": "EDGE",
+      "age": 26,
+      "ovr": 82
+    },
+    {
+      "player": "Nehemiah Pritchett",
+      "position": "CB",
+      "age": 26,
+      "ovr": 74
+    }
+  ],
+  "draft_capital_confirmed_agreements": {
+    "2027": [
+      2,
+      11,
+      22,
+      44
+    ],
+    "2028_first_round": [
+      "OKC",
+      "LV"
+    ]
+  }
 }
