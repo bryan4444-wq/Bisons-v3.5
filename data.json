@@ -1,0 +1,1239 @@
+{
+  "checkpoint": "2027-01-18T09:32:00-06:00",
+  "team": "Oklahoma City Bisons",
+  "record": {
+    "wins": 8,
+    "losses": 9,
+    "status": "final",
+    "season": 2026,
+    "team": "Indianapolis Colts"
+  },
+  "owner": "Bryan Luong",
+  "purchase_price_usd": 6900000000,
+  "ownership_percent": 100,
+  "owner_titles": [
+    "Owner",
+    "Chairman",
+    "General Manager"
+  ],
+  "under_luong": {
+    "wins": 5,
+    "losses": 1,
+    "points_for": 165,
+    "points_against": 112,
+    "differential": 53,
+    "points_per_game": 27.5,
+    "points_allowed_per_game": 18.7
+  },
+  "games_after_acquisition": [
+    {
+      "week": 12,
+      "opponent": "New York Giants",
+      "result": "W 37–14",
+      "record": "4–8",
+      "points_for": 37,
+      "points_against": 14
+    },
+    {
+      "week": 14,
+      "opponent": "@ Philadelphia Eagles",
+      "result": "W 34–23",
+      "record": "5–8",
+      "points_for": 34,
+      "points_against": 23
+    },
+    {
+      "week": 15,
+      "opponent": "@ Tennessee Titans",
+      "result": "W 26–14",
+      "record": "6–8",
+      "points_for": 26,
+      "points_against": 14
+    },
+    {
+      "week": 16,
+      "opponent": "Cincinnati Bengals",
+      "result": "L 6–24",
+      "record": "6–9",
+      "points_for": 6,
+      "points_against": 24
+    },
+    {
+      "week": 17,
+      "opponent": "@ Cleveland Browns",
+      "result": "W 39–17",
+      "record": "7–9",
+      "points_for": 39,
+      "points_against": 17
+    },
+    {
+      "week": 18,
+      "opponent": "Jacksonville Jaguars",
+      "result": "W 23–20 OT",
+      "record": "8–9",
+      "points_for": 23,
+      "points_against": 20
+    }
+  ],
+  "schedule": [
+    {
+      "week": 1,
+      "opponent": "Baltimore Ravens",
+      "result": "L 23–41",
+      "record": "0–1",
+      "points_for": 23,
+      "points_against": 41
+    },
+    {
+      "week": 2,
+      "opponent": "@ Kansas City Chiefs",
+      "result": "L 30–33",
+      "record": "0–2",
+      "points_for": 30,
+      "points_against": 33
+    },
+    {
+      "week": 3,
+      "opponent": "Houston Texans",
+      "result": "W 19–17",
+      "record": "1–2",
+      "points_for": 19,
+      "points_against": 17
+    },
+    {
+      "week": 4,
+      "opponent": "@ Washington Commanders",
+      "result": "W 30–13",
+      "record": "2–2",
+      "points_for": 30,
+      "points_against": 13
+    },
+    {
+      "week": 5,
+      "opponent": "@ Pittsburgh Steelers",
+      "result": "L 22–34",
+      "record": "2–3",
+      "points_for": 22,
+      "points_against": 34
+    },
+    {
+      "week": 6,
+      "opponent": "Tennessee Titans",
+      "result": "L 20–26",
+      "record": "2–4",
+      "points_for": 20,
+      "points_against": 26
+    },
+    {
+      "week": 7,
+      "opponent": "@ Minnesota Vikings",
+      "result": "L 10–16",
+      "record": "2–5",
+      "points_for": 10,
+      "points_against": 16
+    },
+    {
+      "week": 8,
+      "opponent": "@ Jacksonville Jaguars",
+      "result": "L 7–42",
+      "record": "2–6",
+      "points_for": 7,
+      "points_against": 42
+    },
+    {
+      "week": 9,
+      "opponent": "Dallas Cowboys",
+      "result": "L 23–27",
+      "record": "2–7",
+      "points_for": 23,
+      "points_against": 27
+    },
+    {
+      "week": 10,
+      "opponent": "Miami Dolphins",
+      "result": "W 24–22",
+      "record": "3–7",
+      "points_for": 24,
+      "points_against": 22
+    },
+    {
+      "week": 11,
+      "opponent": "@ Houston Texans",
+      "result": "L 3–26",
+      "record": "3–8",
+      "points_for": 3,
+      "points_against": 26
+    },
+    {
+      "week": 12,
+      "opponent": "New York Giants",
+      "result": "W 37–14",
+      "record": "4–8",
+      "points_for": 37,
+      "points_against": 14
+    },
+    {
+      "week": 13,
+      "opponent": "Bye",
+      "result": "—",
+      "record": "4–8",
+      "points_for": null,
+      "points_against": null
+    },
+    {
+      "week": 14,
+      "opponent": "@ Philadelphia Eagles",
+      "result": "W 34–23",
+      "record": "5–8",
+      "points_for": 34,
+      "points_against": 23
+    },
+    {
+      "week": 15,
+      "opponent": "@ Tennessee Titans",
+      "result": "W 26–14",
+      "record": "6–8",
+      "points_for": 26,
+      "points_against": 14
+    },
+    {
+      "week": 16,
+      "opponent": "Cincinnati Bengals",
+      "result": "L 6–24",
+      "record": "6–9",
+      "points_for": 6,
+      "points_against": 24
+    },
+    {
+      "week": 17,
+      "opponent": "@ Cleveland Browns",
+      "result": "W 39–17",
+      "record": "7–9",
+      "points_for": 39,
+      "points_against": 17
+    },
+    {
+      "week": 18,
+      "opponent": "Jacksonville Jaguars",
+      "result": "W 23–20 OT",
+      "record": "8–9",
+      "points_for": 23,
+      "points_against": 20
+    }
+  ],
+  "player_transactions_after_acquisition": [
+    {
+      "player": "DK Metcalf",
+      "position": "WR",
+      "ovr": 82,
+      "development": "Star",
+      "term": "2 years",
+      "base_value": "$12.50M"
+    },
+    {
+      "player": "Germaine Pratt",
+      "position": "WILL",
+      "ovr": 76,
+      "development": "Normal",
+      "term": "1 year",
+      "base_value": "$3.90M"
+    },
+    {
+      "player": "Marquise Brown",
+      "position": "WR",
+      "ovr": 75,
+      "development": "Normal",
+      "term": "3 years",
+      "base_value": "$10.80M"
+    },
+    {
+      "player": "Ryan Neuzil",
+      "position": "C",
+      "ovr": 77,
+      "development": "Star",
+      "term": "3 years",
+      "base_value": "$17.73M"
+    }
+  ],
+  "league_signings": [
+    {
+      "player": "Taylor Decker",
+      "team": "NYJ",
+      "years": 1,
+      "contract_usd_millions": 10.36
+    },
+    {
+      "player": "Joey Bosa",
+      "team": "CAR",
+      "years": 1,
+      "contract_usd_millions": 3.71
+    },
+    {
+      "player": "Justin Reid",
+      "team": "MIA",
+      "years": 1,
+      "contract_usd_millions": 15.01
+    },
+    {
+      "player": "Tyreek Hill",
+      "team": "SF",
+      "years": 1,
+      "contract_usd_millions": 5.54
+    },
+    {
+      "player": "Aaron Rodgers",
+      "team": "BAL",
+      "years": 1,
+      "contract_usd_millions": 31.97
+    },
+    {
+      "player": "Matt Milano",
+      "team": "ARI",
+      "years": 1,
+      "contract_usd_millions": 3.9
+    },
+    {
+      "player": "Graham Glasgow",
+      "team": "ATL",
+      "years": 1,
+      "contract_usd_millions": 3.69
+    },
+    {
+      "player": "Nick Folk",
+      "team": "ATL",
+      "years": 1,
+      "contract_usd_millions": 1.2
+    },
+    {
+      "player": "Jack Conklin",
+      "team": "LV",
+      "years": 1,
+      "contract_usd_millions": 3.97
+    },
+    {
+      "player": "Bryce Baringer",
+      "team": "PIT",
+      "years": 1,
+      "contract_usd_millions": 1.95
+    },
+    {
+      "player": "Xavier Woods",
+      "team": "ATL",
+      "years": 1,
+      "contract_usd_millions": 2.98
+    },
+    {
+      "player": "Jimmie Ward",
+      "team": "MIA",
+      "years": 1,
+      "contract_usd_millions": 1.65
+    },
+    {
+      "player": "Jerome Baker",
+      "team": "KC",
+      "years": 1,
+      "contract_usd_millions": 4.72
+    },
+    {
+      "player": "Daniel Carlson",
+      "team": "MIA",
+      "years": 1,
+      "contract_usd_millions": 1.14
+    },
+    {
+      "player": "James Daniels",
+      "team": "PIT",
+      "years": 1,
+      "contract_usd_millions": 3.2
+    },
+    {
+      "player": "Sione Takitaki",
+      "team": "DAL",
+      "years": 1,
+      "contract_usd_millions": 2.56
+    },
+    {
+      "player": "Khari Blasingame",
+      "team": "CAR",
+      "years": 1,
+      "contract_usd_millions": 2.0
+    },
+    {
+      "player": "Ryan Bates",
+      "team": "PHI",
+      "years": 1,
+      "contract_usd_millions": 1.39
+    },
+    {
+      "player": "Jacob Phillips",
+      "team": "CLE",
+      "years": 1,
+      "contract_usd_millions": 1.15
+    },
+    {
+      "player": "Jakob Johnson",
+      "team": "CIN",
+      "years": 1,
+      "contract_usd_millions": 1.14
+    },
+    {
+      "player": "Jabril Cox",
+      "team": "NE",
+      "years": 1,
+      "contract_usd_millions": 1.35
+    },
+    {
+      "player": "Ochaun Mathis",
+      "team": "NYJ",
+      "years": 1,
+      "contract_usd_millions": 1.35
+    },
+    {
+      "player": "Baylon Spector",
+      "team": "DEN",
+      "years": 1,
+      "contract_usd_millions": 1.35
+    },
+    {
+      "player": "Giovanni Ricci",
+      "team": "TB",
+      "years": 1,
+      "contract_usd_millions": 1.14
+    },
+    {
+      "player": "Jamon Dumas-Johnson",
+      "team": "CAR",
+      "years": 2,
+      "contract_usd_millions": 2.7
+    }
+  ],
+  "retirements": [
+    {
+      "player": "Bobby Wagner",
+      "final_ovr": 80,
+      "legacy_score": 16000
+    },
+    {
+      "player": "Tyler Lockett",
+      "final_ovr": 75,
+      "legacy_score": 5200
+    }
+  ],
+  "front_office": [
+    {
+      "name": "Bryan Luong",
+      "role": "Owner, Chairman & General Manager"
+    },
+    {
+      "name": "Bobby Wagner",
+      "role": "Director of Football Operations"
+    },
+    {
+      "name": "Pete Carroll",
+      "role": "Senior Football Advisor"
+    },
+    {
+      "name": "Scot McCloughan",
+      "role": "Director of Pro and College Scouting"
+    },
+    {
+      "name": "Ed Dodds",
+      "role": "Assistant GM — Contracts and Salary Cap"
+    },
+    {
+      "name": "Shane Steichen",
+      "role": "Head Coach"
+    },
+    {
+      "name": "KJ Wright",
+      "role": "Defensive Coordinator"
+    },
+    {
+      "name": "Sarah Mitchell",
+      "role": "Senior Manager of Business Operations"
+    },
+    {
+      "name": "Emily Carter",
+      "role": "Executive Assistant to Bryan"
+    },
+    {
+      "name": "Andy Collins",
+      "role": "Logistics Coordinator"
+    }
+  ],
+  "richardson": {
+    "ovr": 81,
+    "previous_ovr": 68,
+    "stats": {
+      "Completions": "109",
+      "Attempts": "183",
+      "Passing yards": "2,155",
+      "Completion percentage": "59.6%",
+      "Yards per attempt": "11.8",
+      "Passing touchdowns": "16",
+      "Interceptions": "6",
+      "Touchdown percentage": "8.7%",
+      "Interception percentage": "3.3%",
+      "Longest completion": "59",
+      "Sacks": "19",
+      "Sack percentage": "9.4%",
+      "Passer rating": "116.3",
+      "Recorded snaps": "384"
+    },
+    "public_qb_endorsement": true,
+    "rushing_yards": 492,
+    "rushing_td": 7,
+    "current_team": "Oklahoma City Bisons",
+    "long_term_status": "Under evaluation; no extension or trade agreed"
+  },
+  "roster_status": "End-of-2026 roster; full roster, cap and draft inventory pending reconciliation",
+  "original_2027_first_round_pick_holder": "New York Jets",
+  "news": [
+    {
+      "date": "2027-01-18",
+      "title": "Oklahoma City enters its inaugural offseason",
+      "url": "offseason.html"
+    },
+    {
+      "date": "2027-01-10",
+      "title": "Colts close Indianapolis era with overtime victory",
+      "url": "week18.html"
+    },
+    {
+      "date": "2027-01-10",
+      "title": "The six-game Luong–Steichen finish",
+      "url": "game-recaps.html"
+    },
+    {
+      "date": "2027-01-10",
+      "title": "Forever Indianapolis: the Colts’ final home game",
+      "url": "farewell.html"
+    },
+    {
+      "date": "2027-01-10",
+      "title": "Mina Kimes joins Indianapolis farewell documentary",
+      "url": "documentary.html"
+    },
+    {
+      "date": "2027-01-04",
+      "title": "NFL approves move to Oklahoma City; Bisons unveiled",
+      "url": "relocation.html"
+    },
+    {
+      "date": "2027-01-04",
+      "title": "Introducing the Oklahoma City Bisons",
+      "url": "bisons.html"
+    },
+    {
+      "date": "2027-01-04",
+      "title": "Luong prioritizes player health at press conference",
+      "url": "press-health.html"
+    },
+    {
+      "date": "2027-01-04",
+      "title": "Colts surge to 7–9 with one game left",
+      "url": "turnaround.html"
+    },
+    {
+      "date": "2027-01-04",
+      "title": "Richardson’s resurgence powers Indianapolis",
+      "url": "richardson.html"
+    },
+    {
+      "date": "2026-11-29",
+      "title": "Colts dominate Giants in Luong’s first game",
+      "url": "giants.html"
+    },
+    {
+      "date": null,
+      "title": "What on Earth Is Happening in Indianapolis?",
+      "url": "mercer.html"
+    },
+    {
+      "date": "2026-11-27",
+      "title": "Colts add four free agents",
+      "url": "signings.html"
+    },
+    {
+      "date": "2026-11-27",
+      "title": "Luong completes Colts acquisition",
+      "url": "acquisition.html"
+    }
+  ],
+  "relocation": {
+    "announced": "2027-01-04",
+    "effective_season": 2027,
+    "new_team": "Oklahoma City Bisons",
+    "colts_history_remains_in_indianapolis": true,
+    "league_approved": true,
+    "stadium": {
+      "name": "Love’s Field",
+      "planned_capacity": 87000,
+      "construction_value_usd": 2500000000,
+      "target_opening": "2027 Week 1"
+    },
+    "headquarters": {
+      "location": "Lake Hefner",
+      "budget_usd": 250000000,
+      "target_completion": "conclusion of 2026 season"
+    },
+    "identity_assets": [
+      "assets/classic.png",
+      "assets/heritage.png",
+      "assets/midnight.png"
+    ]
+  },
+  "first_round_pick_ambition": "Publicly stated; no pick acquired",
+  "farewell": {
+    "tribute_completed": true,
+    "documentary_status": "in production",
+    "digital_free": true,
+    "physical_and_memorabilia_proceeds": "local communities and partnered charities",
+    "postgame_access_hours": 2
+  },
+  "phase": "2027 offseason opening · postseason evaluation",
+  "final_2026_statistics": {
+    "passing": {
+      "columns": [
+        "Statistic",
+        "Anthony Richardson Sr."
+      ],
+      "rows": [
+        [
+          "Completions",
+          "109"
+        ],
+        [
+          "Attempts",
+          "183"
+        ],
+        [
+          "Passing yards",
+          "2,155"
+        ],
+        [
+          "Completion percentage",
+          "59.6%"
+        ],
+        [
+          "Yards per attempt",
+          "11.8"
+        ],
+        [
+          "Passing touchdowns",
+          "16"
+        ],
+        [
+          "Interceptions",
+          "6"
+        ],
+        [
+          "Touchdown percentage",
+          "8.7%"
+        ],
+        [
+          "Interception percentage",
+          "3.3%"
+        ],
+        [
+          "Longest completion",
+          "59"
+        ],
+        [
+          "Sacks",
+          "19"
+        ],
+        [
+          "Sack percentage",
+          "9.4%"
+        ],
+        [
+          "Passer rating",
+          "116.3"
+        ],
+        [
+          "Recorded snaps",
+          "384"
+        ]
+      ]
+    },
+    "rushing": {
+      "columns": [
+        "Player",
+        "ATT",
+        "YDS",
+        "AVG",
+        "TD",
+        "FUM"
+      ],
+      "rows": [
+        [
+          "Jonathan Taylor",
+          "289",
+          "1,442",
+          "5.0",
+          "11",
+          "5"
+        ],
+        [
+          "Anthony Richardson",
+          "26",
+          "492",
+          "18.9",
+          "7",
+          "7"
+        ],
+        [
+          "Seth McGowan",
+          "94",
+          "428",
+          "4.6",
+          "3",
+          "1"
+        ],
+        [
+          "DJ Giddens",
+          "15",
+          "86",
+          "5.7",
+          "2",
+          "0"
+        ],
+        [
+          "Deion Burks",
+          "3",
+          "21",
+          "7.0",
+          "0",
+          "2"
+        ],
+        [
+          "Marquise Brown",
+          "3",
+          "16",
+          "5.3",
+          "0",
+          "0"
+        ],
+        [
+          "DK Metcalf",
+          "2",
+          "15",
+          "7.5",
+          "0",
+          "1"
+        ],
+        [
+          "Tyler Warren",
+          "4",
+          "9",
+          "2.3",
+          "1",
+          "0"
+        ]
+      ]
+    },
+    "receiving": {
+      "columns": [
+        "Player",
+        "REC",
+        "YDS",
+        "AVG",
+        "TD",
+        "Drops"
+      ],
+      "rows": [
+        [
+          "DK Metcalf",
+          "63",
+          "853",
+          "13.5",
+          "5",
+          "2"
+        ],
+        [
+          "Tyler Warren",
+          "60",
+          "551",
+          "9.2",
+          "5",
+          "2"
+        ],
+        [
+          "Marquise Brown",
+          "22",
+          "309",
+          "14.0",
+          "2",
+          "2"
+        ],
+        [
+          "Jonathan Taylor",
+          "40",
+          "276",
+          "6.9",
+          "0",
+          "0"
+        ],
+        [
+          "Deion Burks",
+          "16",
+          "139",
+          "8.7",
+          "0",
+          "2"
+        ],
+        [
+          "Anthony Gould",
+          "5",
+          "92",
+          "18.4",
+          "0",
+          "0"
+        ],
+        [
+          "Alec Pierce",
+          "5",
+          "72",
+          "14.4",
+          "0",
+          "0"
+        ],
+        [
+          "Nick Westbrook-Ikhine",
+          "5",
+          "54",
+          "10.8",
+          "0",
+          "0"
+        ],
+        [
+          "Seth McGowan",
+          "9",
+          "44",
+          "4.9",
+          "0",
+          "0"
+        ],
+        [
+          "Drew Ogletree",
+          "8",
+          "21",
+          "2.6",
+          "0",
+          "0"
+        ],
+        [
+          "DJ Giddens",
+          "2",
+          "8",
+          "4.0",
+          "0",
+          "1"
+        ]
+      ]
+    },
+    "blocking": {
+      "columns": [
+        "Player",
+        "POS",
+        "Pancakes",
+        "Sacks allowed",
+        "Snaps"
+      ],
+      "rows": [
+        [
+          "Tanor Bortolini",
+          "C",
+          "71",
+          "2",
+          "363"
+        ],
+        [
+          "Ryan Neuzil",
+          "RT",
+          "55",
+          "3",
+          "415"
+        ],
+        [
+          "Bernhard Raimann",
+          "LT",
+          "50",
+          "5",
+          "280"
+        ],
+        [
+          "Jalen Farmer",
+          "LG",
+          "41",
+          "4",
+          "420"
+        ],
+        [
+          "Charlie Heck",
+          "LT",
+          "29",
+          "4",
+          "173"
+        ],
+        [
+          "Matt Goncalves",
+          "RG",
+          "28",
+          "0",
+          "420"
+        ],
+        [
+          "Jalen Travis",
+          "RT",
+          "3",
+          "0",
+          "39"
+        ],
+        [
+          "Luke Rhodes",
+          "LS",
+          "0",
+          "0",
+          "58"
+        ],
+        [
+          "Luke Tenuta",
+          "RG",
+          "0",
+          "0",
+          "37"
+        ],
+        [
+          "Dalton Tucker",
+          "LG",
+          "0",
+          "0",
+          "1"
+        ],
+        [
+          "Sedrick Van Pran-Granger",
+          "C",
+          "0",
+          "0",
+          "3"
+        ]
+      ]
+    },
+    "defense": {
+      "columns": [
+        "Player",
+        "POS",
+        "TAK",
+        "TFL",
+        "SACK",
+        "FF",
+        "FR",
+        "INT",
+        "PD"
+      ],
+      "rows": [
+        [
+          "Akeem Davis-Gaither",
+          "MIKE",
+          "90",
+          "4",
+          "0",
+          "0",
+          "0",
+          "1",
+          "3"
+        ],
+        [
+          "A.J. Haulcy",
+          "SS",
+          "81",
+          "0",
+          "0",
+          "1",
+          "0",
+          "1",
+          "7"
+        ],
+        [
+          "CJ Allen",
+          "MIKE",
+          "74",
+          "5",
+          "3",
+          "0",
+          "0",
+          "0",
+          "7"
+        ],
+        [
+          "Camryn Bynum",
+          "FS",
+          "73",
+          "0",
+          "0",
+          "1",
+          "0",
+          "3",
+          "8"
+        ],
+        [
+          "Justin Walley",
+          "CB",
+          "73",
+          "4",
+          "2",
+          "3",
+          "0",
+          "0",
+          "8"
+        ],
+        [
+          "Bryce Boettcher",
+          "WILL",
+          "59",
+          "1",
+          "0.5",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "Adetomiwa Adebawore",
+          "DT",
+          "50",
+          "7",
+          "10",
+          "1",
+          "1",
+          "0",
+          "3"
+        ],
+        [
+          "Sauce Gardner",
+          "CB",
+          "46",
+          "0",
+          "0.5",
+          "0",
+          "0",
+          "2",
+          "11"
+        ],
+        [
+          "Charvarius Ward Sr.",
+          "CB",
+          "46",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "11"
+        ],
+        [
+          "Hunter Wohler",
+          "SS",
+          "44",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "Laiatu Latu",
+          "LEDG",
+          "43",
+          "8",
+          "7.5",
+          "1",
+          "0",
+          "0",
+          "2"
+        ],
+        [
+          "Germaine Pratt",
+          "WILL",
+          "37",
+          "3",
+          "1.5",
+          "0",
+          "0",
+          "1",
+          "4"
+        ],
+        [
+          "JT Tuimoloau",
+          "REDG",
+          "35",
+          "3",
+          "5",
+          "2",
+          "0",
+          "0",
+          "7"
+        ],
+        [
+          "Austin Ajiake",
+          "WILL",
+          "34",
+          "1",
+          "0",
+          "1",
+          "0",
+          "0",
+          "1"
+        ],
+        [
+          "Cam Taylor-Britt",
+          "CB",
+          "30",
+          "1",
+          "1",
+          "0",
+          "0",
+          "0",
+          "3"
+        ],
+        [
+          "Arden Key",
+          "REDG",
+          "28",
+          "1",
+          "2",
+          "2",
+          "2",
+          "0",
+          "0"
+        ],
+        [
+          "Caden Curry",
+          "LEDG",
+          "26",
+          "1",
+          "1",
+          "0",
+          "2",
+          "0",
+          "0"
+        ],
+        [
+          "Jerry Tillery",
+          "DT",
+          "23",
+          "3",
+          "2.5",
+          "1",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "Jaylon Carlies",
+          "WILL",
+          "22",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "1"
+        ],
+        [
+          "Tim Smith",
+          "DT",
+          "12",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "George Gumbs Jr.",
+          "REDG",
+          "10",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "Kevin Givens",
+          "DT",
+          "9",
+          "0",
+          "1",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "Johnathan Edwards",
+          "CB",
+          "6",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1",
+          "1"
+        ],
+        [
+          "West Weeks",
+          "MIKE",
+          "3",
+          "0",
+          "0",
+          "0",
+          "0",
+          "0",
+          "1"
+        ]
+      ]
+    }
+  },
+  "final_2026_standings": [
+    {
+      "team": "Jacksonville Jaguars",
+      "record": "10–7"
+    },
+    {
+      "team": "Indianapolis Colts",
+      "record": "8–9"
+    },
+    {
+      "team": "Houston Texans",
+      "record": "5–12"
+    },
+    {
+      "team": "Tennessee Titans",
+      "record": "2–15"
+    }
+  ],
+  "final_2026_team_totals": {
+    "points_for": 376,
+    "points_against": 409,
+    "differential": -33
+  },
+  "week18": {
+    "result": "W 23–20 OT",
+    "player_of_game": "Jonathan Taylor",
+    "richardson_rushing_td": 1,
+    "kicker": null
+  },
+  "website_release": "3.5.0",
+  "current_regular_season_record": {
+    "wins": 0,
+    "losses": 0
+  },
+  "confirmed_2027_offseason_transactions": []
+}
