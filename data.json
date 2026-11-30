@@ -1,5 +1,5 @@
 {
-  "checkpoint": "2027-01-25T08:00:00-06:00",
+  "checkpoint": "2027-05-01 · draft concluded; UDFA not begun",
   "team": "Oklahoma City Bisons",
   "record": {
     "wins": 8,
@@ -462,9 +462,24 @@
     "current_team": "Oklahoma City Bisons",
     "long_term_status": "Under evaluation; no extension or trade agreed"
   },
-  "roster_status": "Partial roster after eight reported trade agreements; implementation pending reconciliation",
+  "roster_status": "Projected post-draft personnel; reconciliation pending",
   "original_2027_first_round_pick_holder": "New York Jets",
   "news": [
+    {
+      "date": "2027-05-01",
+      "title": "Nine Picks, No Excuses: Inside the Oklahoma City Bisons' Inaugural NFL Draft",
+      "url": "draft-recap.html"
+    },
+    {
+      "date": "2027 NFL Draft",
+      "title": "The Quarterback and the Hunter: Oklahoma City's Aggressive Draft Night Takes Shape",
+      "url": "draft-live.html"
+    },
+    {
+      "date": "2027-01-25",
+      "title": "The $455 Million Reset: Inside Oklahoma City's Radical Offseason Rebuild",
+      "url": "reset-542.html"
+    },
     {
       "date": "2027-01-25",
       "title": "The Great Reset: Inside the Bisons' Radical Eight-Trade Rebuild",
@@ -564,7 +579,7 @@
       "assets/midnight.png"
     ]
   },
-  "first_round_pick_ambition": "Reported acquired #2, #11, #22",
+  "first_round_pick_ambition": "Drafted #2 and #8; traded #22 to Seattle",
   "farewell": {
     "tribute_completed": true,
     "documentary_status": "in production",
@@ -572,7 +587,7 @@
     "physical_and_memorabilia_proceeds": "local communities and partnered charities",
     "postgame_access_hours": 2
   },
-  "phase": "2027 offseason · free agency opening",
+  "phase": "2027 post-draft",
   "final_2026_statistics": {
     "passing": {
       "columns": [
@@ -1172,7 +1187,7 @@
     "richardson_rushing_td": 1,
     "kicker": null
   },
-  "website_release": "3.5.1",
+  "website_release": "3.5.4",
   "current_regular_season_record": {
     "wins": 0,
     "losses": 0
@@ -1181,43 +1196,63 @@
   "reported_2027_trade_agreements": [
     {
       "partner": "Miami",
-      "receives": "#2 overall",
-      "sends": "Anthony Richardson; #46; 2028 OKC R2"
+      "receives": "No. 2",
+      "sends": "Richardson, No. 46, 2028 second"
     },
     {
       "partner": "Seattle",
-      "receives": "#22 overall",
-      "sends": "Laiatu Latu; Arden Key"
+      "receives": "No. 22",
+      "sends": "Latu, Arden Key"
     },
     {
       "partner": "Las Vegas",
-      "receives": "Ashton Jeanty; Jack Bech; #11; #44; 2028 LV R1 and R2",
-      "sends": "Jonathan Taylor; Sauce Gardner; 2028 OKC R5"
+      "receives": "Jeanty, Bech, Nos. 11 and 44, 2028 first and second",
+      "sends": "Taylor, Gardner, 2028 fifth"
     },
     {
       "partner": "Seattle",
-      "receives": "Nehemiah Pritchett; Beau Stephens; 2028 SEA R3",
-      "sends": "Alec Pierce; 2028 OKC R7"
+      "receives": "Nehemiah Pritchett, Beau Stephens, 2028 third",
+      "sends": "Pierce, 2028 seventh"
     },
     {
       "partner": "Miami",
-      "receives": "De’Von Achane; Malik Willis",
-      "sends": "#86 (via Seattle)"
+      "receives": "Achane, Willis",
+      "sends": "No. 86"
     },
     {
       "partner": "Philadelphia",
-      "receives": "Cooper DeJean",
-      "sends": "Charvarius Ward; #128"
+      "receives": "DeJean",
+      "sends": "Ward, No. 128"
     },
     {
       "partner": "Green Bay",
-      "receives": "Evan Williams; 2028 GB R7",
-      "sends": "Camryn Bynum; #141; 2028 OKC R6"
+      "receives": "Williams, 2028 seventh",
+      "sends": "Camryn Bynum, No. 141, 2028 sixth"
     },
     {
       "partner": "Philadelphia",
-      "receives": "Nolan Smith Jr.",
-      "sends": "JT Tuimoloau; 2029 OKC R4"
+      "receives": "Smith Jr.",
+      "sends": "JT Tuimoloau, 2029 fourth"
+    },
+    {
+      "partner": "Trade lottery",
+      "receives": "Quentin Lake",
+      "sends": "Compensation unconfirmed"
+    },
+    {
+      "partner": "Dallas",
+      "receives": "Booker",
+      "sends": "Lake, Stephens, No. 110, 2029 seventh"
+    },
+    {
+      "partner": "Minnesota",
+      "receives": "No. 147, 2028 fifth, 2029 seventh",
+      "sends": "Willis"
+    },
+    {
+      "partner": "New Orleans",
+      "receives": "Danny Stutsman, No. 68",
+      "sends": "Cam Taylor-Britt, No. 147"
     }
   ],
   "reported_2027_extensions": [
@@ -1243,72 +1278,1628 @@
       "aav_m": 22
     }
   ],
-  "incoming_players": [
-    {
-      "player": "Malik Willis",
-      "position": "QB",
-      "age": 28,
-      "ovr": 72
-    },
-    {
-      "player": "De’Von Achane",
-      "position": "HB",
-      "age": 25,
-      "ovr": 85
-    },
-    {
-      "player": "Ashton Jeanty",
-      "position": "HB",
-      "age": 23,
-      "ovr": 82
-    },
-    {
-      "player": "Jack Bech",
-      "position": "WR",
-      "age": 24,
-      "ovr": 73
-    },
-    {
-      "player": "Beau Stephens",
-      "position": "LG",
-      "age": 24,
-      "ovr": 70
-    },
-    {
-      "player": "Cooper DeJean",
-      "position": "CB",
-      "age": 24,
-      "ovr": 84
-    },
-    {
-      "player": "Evan Williams",
-      "position": "FS",
-      "age": 26,
-      "ovr": 87
-    },
-    {
-      "player": "Nolan Smith Jr.",
-      "position": "EDGE",
-      "age": 26,
-      "ovr": 82
-    },
-    {
-      "player": "Nehemiah Pritchett",
-      "position": "CB",
-      "age": 26,
-      "ovr": 74
-    }
-  ],
   "draft_capital_confirmed_agreements": {
-    "2027": [
-      2,
-      11,
-      22,
-      44
-    ],
+    "remaining_2027": [],
     "2028_first_round": [
       "OKC",
-      "LV"
+      "LV",
+      "SEA"
+    ],
+    "2028_fifth_sent_to_Arizona_origin_unconfirmed": true,
+    "2029_seventh_added_from_Seattle": true
+  },
+  "reported_2027_free_agent_agreements": [
+    {
+      "Player": "Malcolm Roach",
+      "Position": "DT",
+      "Years": "3",
+      "Total": "$18M",
+      "AAV": "$6M",
+      "Guarantees": "$12M"
+    },
+    {
+      "Player": "Jermaine Johnson II",
+      "Position": "EDGE",
+      "Years": "2*",
+      "Total": "$13M",
+      "AAV": "$6.5M",
+      "Guarantees": "$8M"
+    },
+    {
+      "Player": "Drew Lock",
+      "Position": "QB",
+      "Years": "3",
+      "Total": "$10.5M",
+      "AAV": "$3.5M",
+      "Guarantees": "$6M"
+    },
+    {
+      "Player": "Isaac TeSlaa",
+      "Position": "WR",
+      "Years": "2",
+      "Total": "$6M",
+      "AAV": "$3M",
+      "Guarantees": "$3M"
+    },
+    {
+      "Player": "Elijah Sarratt",
+      "Position": "WR",
+      "Years": "2",
+      "Total": "$3.5M",
+      "AAV": "$1.75M",
+      "Guarantees": "$1M"
+    },
+    {
+      "Player": "Chig Okonkwo",
+      "Position": "TE",
+      "Years": "3",
+      "Total": "$10.5M",
+      "AAV": "$3.5M",
+      "Guarantees": "$5M"
+    },
+    {
+      "Player": "Braxton Jones",
+      "Position": "OT",
+      "Years": "2",
+      "Total": "$10M",
+      "AAV": "$5M",
+      "Guarantees": "See structure"
+    },
+    {
+      "Player": "Mekhi Becton",
+      "Position": "OL",
+      "Years": "1",
+      "Total": "$2.5M",
+      "AAV": "$2.5M",
+      "Guarantees": "Unspecified"
+    },
+    {
+      "Player": "Myles Murphy",
+      "Position": "EDGE",
+      "Years": "1",
+      "Total": "$3.5M",
+      "AAV": "$3.5M",
+      "Guarantees": "Unspecified"
+    },
+    {
+      "Player": "Ty Okada",
+      "Position": "FS",
+      "Years": "2",
+      "Total": "$10M",
+      "AAV": "$5M",
+      "Guarantees": "See structure"
+    },
+    {
+      "Player": "George Pickens",
+      "Position": "WR",
+      "Years": "4",
+      "Total": "$100M",
+      "AAV": "$25M",
+      "Guarantees": "$60M"
+    }
+  ],
+  "projected_depth_chart": {
+    "offense": [
+      [
+        "QB",
+        "Drew Mestemaker / Drew Lock",
+        "Brendan Sorsby, Riley Leonard"
+      ],
+      [
+        "HB",
+        "De’Von Achane / Ashton Jeanty",
+        "Seth McGowan, DJ Giddens"
+      ],
+      [
+        "FB",
+        "Terrance Carter Jr.",
+        "Natural fullback"
+      ],
+      [
+        "WR X",
+        "George Pickens",
+        "Isaac TeSlaa, Elijah Sarratt"
+      ],
+      [
+        "WR Z",
+        "Cam Coleman / Isaac TeSlaa",
+        "Nyck Harbor, Mecole Hardman, Deion Burks"
+      ],
+      [
+        "WR slot",
+        "Jack Bech",
+        "Open competition"
+      ],
+      [
+        "TE",
+        "Tyler Warren",
+        "Chig Okonkwo, Harrison Bryant"
+      ],
+      [
+        "LT",
+        "Bernhard Raimann",
+        "Braxton Jones, Austin Siereveld, Reid Holskey"
+      ],
+      [
+        "LG",
+        "Jalen Farmer",
+        "Alec Anderson, Joshua Gray"
+      ],
+      [
+        "C",
+        "Tanor Bortolini",
+        "Elijah Klein, Sedrick Van Pran-Granger"
+      ],
+      [
+        "RG",
+        "Tyler Booker",
+        "Mekhi Becton"
+      ],
+      [
+        "RT",
+        "Matt Goncalves",
+        "Jalen Travis"
+      ]
+    ],
+    "defense": [
+      [
+        "LEDGE",
+        "Nolan Smith Jr.",
+        "Caden Curry"
+      ],
+      [
+        "DT1",
+        "Malcolm Roach",
+        "David Stone"
+      ],
+      [
+        "DT2",
+        "Adetomiwa Adebawore",
+        "Elijah Chatman"
+      ],
+      [
+        "REDGE",
+        "Dylan Stewart / Jermaine Johnson II",
+        "George Gumbs Jr."
+      ],
+      [
+        "SAM",
+        "Open competition",
+        "Jaylon Carlies, Bryce Boettcher; Noah Sewell reported"
+      ],
+      [
+        "MIKE",
+        "Danny Stutsman",
+        "Ben Roberts, Tahj Chambers; Ivan Pace Jr. reported"
+      ],
+      [
+        "WILL",
+        "CJ Allen",
+        "Bryce Boettcher"
+      ],
+      [
+        "CB1",
+        "Cooper DeJean",
+        "Nehemiah Pritchett"
+      ],
+      [
+        "CB2",
+        "DJ Turner II",
+        "Justin Walley, Shemar Bartholomew"
+      ],
+      [
+        "FS",
+        "Evan Williams",
+        "Ty Okada, Daniel Scott"
+      ],
+      [
+        "SS",
+        "A.J. Haulcy",
+        "Hunter Wohler, Ty Okada"
+      ]
     ]
-  }
+  },
+  "offseason_summary": {
+    "pre_draft_trades": 12,
+    "draft_night_trades": 2,
+    "free_agent_agreements": 11,
+    "trade_extensions": 3,
+    "negotiated_base_commitments_m": 455.5,
+    "pre_draft_cap_space_m": 118.49,
+    "drafted_players": 9,
+    "remaining_2027_picks": 0,
+    "post_draft_cap_space_m": 166
+  },
+  "foundational_cap_schedule": [
+    [
+      "Player",
+      "2027",
+      "2028",
+      "2029",
+      "2030",
+      "2031"
+    ],
+    [
+      "Cooper DeJean",
+      "$14M",
+      "$18M",
+      "$22M",
+      "$26M",
+      "—"
+    ],
+    [
+      "Evan Williams",
+      "$15M",
+      "$18M",
+      "$20M",
+      "$22M",
+      "$25M"
+    ],
+    [
+      "Nolan Smith Jr.",
+      "$16M",
+      "$20M",
+      "$24M",
+      "$28M",
+      "—"
+    ],
+    [
+      "George Pickens",
+      "$32M",
+      "$28M",
+      "$22M",
+      "$18M",
+      "—"
+    ],
+    [
+      "Total",
+      "$77M",
+      "$84M",
+      "$88M",
+      "$94M",
+      "$25M"
+    ]
+  ],
+  "confirmed_identifiable_veterans": [
+    [
+      "Drew Lock",
+      "QB",
+      "4",
+      "30",
+      "70",
+      "Normal"
+    ],
+    [
+      "De'Von Achane",
+      "HB",
+      "33",
+      "25",
+      "85",
+      "Superstar"
+    ],
+    [
+      "Ashton Jeanty",
+      "HB",
+      "2",
+      "23",
+      "82",
+      "Star"
+    ],
+    [
+      "Seth McGowan",
+      "HB",
+      "20",
+      "25",
+      "72",
+      "Normal"
+    ],
+    [
+      "DJ Giddens",
+      "HB",
+      "21",
+      "24",
+      "70",
+      "Normal"
+    ],
+    [
+      "George Pickens",
+      "WR",
+      "6",
+      "26",
+      "88",
+      "Star"
+    ],
+    [
+      "Isaac TeSlaa",
+      "WR",
+      "82",
+      "25",
+      "74",
+      "Normal"
+    ],
+    [
+      "Jack Bech",
+      "WR",
+      "18",
+      "24",
+      "73",
+      "Normal"
+    ],
+    [
+      "Mecole Hardman",
+      "WR",
+      "11",
+      "29",
+      "72",
+      "Normal"
+    ],
+    [
+      "Elijah Sarratt",
+      "WR",
+      "83",
+      "24",
+      "71",
+      "Hidden"
+    ],
+    [
+      "Deion Burks",
+      "WR",
+      "80",
+      "24",
+      "69",
+      "Normal"
+    ],
+    [
+      "Samori Toure",
+      "WR",
+      "81",
+      "29",
+      "65",
+      "Normal"
+    ],
+    [
+      "Tyler Warren",
+      "TE",
+      "84",
+      "25",
+      "81",
+      "Superstar"
+    ],
+    [
+      "Chig Okonkwo",
+      "TE",
+      "85",
+      "27",
+      "74",
+      "Normal"
+    ],
+    [
+      "Harrison Bryant",
+      "TE",
+      "88",
+      "29",
+      "69",
+      "Normal"
+    ],
+    [
+      "Bernhard Raimann",
+      "LT",
+      "79",
+      "29",
+      "86",
+      "Star"
+    ],
+    [
+      "Tyler Booker",
+      "RG",
+      "54",
+      "23",
+      "85",
+      "Star"
+    ],
+    [
+      "Tanor Bortolini",
+      "C",
+      "60",
+      "25",
+      "83",
+      "Star"
+    ],
+    [
+      "Matt Goncalves",
+      "RT",
+      "71",
+      "26",
+      "78",
+      "Normal"
+    ],
+    [
+      "Braxton Jones",
+      "LT",
+      "73",
+      "28",
+      "74",
+      "Normal"
+    ],
+    [
+      "Mekhi Becton",
+      "RG",
+      "77",
+      "28",
+      "73",
+      "Normal"
+    ],
+    [
+      "Jalen Farmer",
+      "LG",
+      "62",
+      "23",
+      "71",
+      "Star"
+    ],
+    [
+      "Alec Anderson",
+      "LG",
+      "74",
+      "27",
+      "70",
+      "Normal"
+    ],
+    [
+      "Jalen Travis",
+      "RT",
+      "75",
+      "25",
+      "70",
+      "Normal"
+    ],
+    [
+      "Elijah Klein",
+      "C",
+      "67",
+      "27",
+      "68",
+      "Normal"
+    ],
+    [
+      "Sedrick Van Pran-Granger",
+      "C",
+      "63",
+      "25",
+      "66",
+      "Normal"
+    ],
+    [
+      "Reid Holskey",
+      "LT",
+      "65",
+      "25",
+      "62",
+      "Normal"
+    ],
+    [
+      "Joshua Gray",
+      "LG",
+      "70",
+      "27",
+      "61",
+      "Normal"
+    ],
+    [
+      "Nolan Rucci",
+      "LT",
+      "76",
+      "25",
+      "61",
+      "Normal"
+    ],
+    [
+      "Nolan Smith Jr.",
+      "LEDGE",
+      "56",
+      "26",
+      "82",
+      "Superstar"
+    ],
+    [
+      "Jermaine Johnson II",
+      "REDGE",
+      "51",
+      "28",
+      "76",
+      "Normal"
+    ],
+    [
+      "Malcolm Roach",
+      "DT",
+      "98",
+      "29",
+      "76",
+      "Normal"
+    ],
+    [
+      "Adetomiwa Adebawore",
+      "DT",
+      "95",
+      "26",
+      "75",
+      "Normal"
+    ],
+    [
+      "Caden Curry",
+      "LEDGE",
+      "55",
+      "24",
+      "71",
+      "Normal"
+    ],
+    [
+      "Elijah Chatman",
+      "DT",
+      "92",
+      "26",
+      "71",
+      "Normal"
+    ],
+    [
+      "George Gumbs Jr.",
+      "REDGE",
+      "52",
+      "24",
+      "70",
+      "Normal"
+    ],
+    [
+      "Danny Stutsman",
+      "MIKE",
+      "29",
+      "24",
+      "75",
+      "Normal"
+    ],
+    [
+      "CJ Allen",
+      "WILL",
+      "53",
+      "22",
+      "74",
+      "Star"
+    ],
+    [
+      "Bryce Boettcher",
+      "WILL",
+      "50",
+      "25",
+      "69",
+      "Normal"
+    ],
+    [
+      "Jaylon Carlies",
+      "WILL",
+      "57",
+      "25",
+      "69",
+      "Normal"
+    ],
+    [
+      "Tahj Chambers",
+      "MIKE",
+      "44",
+      "27",
+      "62",
+      "Normal"
+    ],
+    [
+      "Cooper DeJean",
+      "CB",
+      "36",
+      "24",
+      "84",
+      "Star"
+    ],
+    [
+      "Justin Walley",
+      "CB",
+      "27",
+      "24",
+      "74",
+      "Star"
+    ],
+    [
+      "Nehemiah Pritchett",
+      "CB",
+      "28",
+      "26",
+      "74",
+      "Normal"
+    ],
+    [
+      "Shemar Bartholomew",
+      "CB",
+      "31",
+      "27",
+      "67",
+      "Normal"
+    ],
+    [
+      "Kapena Gushiken",
+      "CB",
+      "34",
+      "25",
+      "65",
+      "Normal"
+    ],
+    [
+      "Natrone Brooks",
+      "CB",
+      "40",
+      "27",
+      "63",
+      "Normal"
+    ],
+    [
+      "Evan Williams",
+      "FS",
+      "37",
+      "26",
+      "87",
+      "Star"
+    ],
+    [
+      "Ty Okada",
+      "FS",
+      "39",
+      "28",
+      "75",
+      "Normal"
+    ],
+    [
+      "A.J. Haulcy",
+      "SS",
+      "25",
+      "23",
+      "74",
+      "Star"
+    ],
+    [
+      "Daniel Scott",
+      "FS",
+      "32",
+      "28",
+      "68",
+      "Normal"
+    ],
+    [
+      "Hunter Wohler",
+      "SS",
+      "30",
+      "24",
+      "65",
+      "Normal"
+    ],
+    [
+      "Trey Washington",
+      "FS",
+      "41",
+      "24",
+      "62",
+      "Normal"
+    ],
+    [
+      "Spencer Shrader",
+      "K",
+      "3",
+      "28",
+      "84",
+      "Normal"
+    ],
+    [
+      "Rigoberto Sanchez",
+      "P",
+      "8",
+      "32",
+      "83",
+      "Star"
+    ],
+    [
+      "Luke Rhodes",
+      "LS",
+      "46",
+      "34",
+      "76",
+      "Normal"
+    ]
+  ],
+  "pre_draft_identifiable_roster": [
+    [
+      "Drew Lock",
+      "QB",
+      "4",
+      "30",
+      "70",
+      "Normal"
+    ],
+    [
+      "De'Von Achane",
+      "HB",
+      "33",
+      "25",
+      "85",
+      "Superstar"
+    ],
+    [
+      "Ashton Jeanty",
+      "HB",
+      "2",
+      "23",
+      "82",
+      "Star"
+    ],
+    [
+      "Seth McGowan",
+      "HB",
+      "20",
+      "25",
+      "72",
+      "Normal"
+    ],
+    [
+      "DJ Giddens",
+      "HB",
+      "21",
+      "24",
+      "70",
+      "Normal"
+    ],
+    [
+      "George Pickens",
+      "WR",
+      "6",
+      "26",
+      "88",
+      "Star"
+    ],
+    [
+      "Isaac TeSlaa",
+      "WR",
+      "82",
+      "25",
+      "74",
+      "Normal"
+    ],
+    [
+      "Jack Bech",
+      "WR",
+      "18",
+      "24",
+      "73",
+      "Normal"
+    ],
+    [
+      "Mecole Hardman",
+      "WR",
+      "11",
+      "29",
+      "72",
+      "Normal"
+    ],
+    [
+      "Elijah Sarratt",
+      "WR",
+      "83",
+      "24",
+      "71",
+      "Hidden"
+    ],
+    [
+      "Deion Burks",
+      "WR",
+      "80",
+      "24",
+      "69",
+      "Normal"
+    ],
+    [
+      "Samori Toure",
+      "WR",
+      "81",
+      "29",
+      "65",
+      "Normal"
+    ],
+    [
+      "Tyler Warren",
+      "TE",
+      "84",
+      "25",
+      "81",
+      "Superstar"
+    ],
+    [
+      "Chig Okonkwo",
+      "TE",
+      "85",
+      "27",
+      "74",
+      "Normal"
+    ],
+    [
+      "Harrison Bryant",
+      "TE",
+      "88",
+      "29",
+      "69",
+      "Normal"
+    ],
+    [
+      "Bernhard Raimann",
+      "LT",
+      "79",
+      "29",
+      "86",
+      "Star"
+    ],
+    [
+      "Tyler Booker",
+      "RG",
+      "54",
+      "23",
+      "85",
+      "Star"
+    ],
+    [
+      "Tanor Bortolini",
+      "C",
+      "60",
+      "25",
+      "83",
+      "Star"
+    ],
+    [
+      "Matt Goncalves",
+      "RT",
+      "71",
+      "26",
+      "78",
+      "Normal"
+    ],
+    [
+      "Braxton Jones",
+      "LT",
+      "73",
+      "28",
+      "74",
+      "Normal"
+    ],
+    [
+      "Mekhi Becton",
+      "RG",
+      "77",
+      "28",
+      "73",
+      "Normal"
+    ],
+    [
+      "Jalen Farmer",
+      "LG",
+      "62",
+      "23",
+      "71",
+      "Star"
+    ],
+    [
+      "Alec Anderson",
+      "LG",
+      "74",
+      "27",
+      "70",
+      "Normal"
+    ],
+    [
+      "Jalen Travis",
+      "RT",
+      "75",
+      "25",
+      "70",
+      "Normal"
+    ],
+    [
+      "Elijah Klein",
+      "C",
+      "67",
+      "27",
+      "68",
+      "Normal"
+    ],
+    [
+      "Sedrick Van Pran-Granger",
+      "C",
+      "63",
+      "25",
+      "66",
+      "Normal"
+    ],
+    [
+      "Reid Holskey",
+      "LT",
+      "65",
+      "25",
+      "62",
+      "Normal"
+    ],
+    [
+      "Joshua Gray",
+      "LG",
+      "70",
+      "27",
+      "61",
+      "Normal"
+    ],
+    [
+      "Nolan Rucci",
+      "LT",
+      "76",
+      "25",
+      "61",
+      "Normal"
+    ],
+    [
+      "Nolan Smith Jr.",
+      "LEDGE",
+      "56",
+      "26",
+      "82",
+      "Superstar"
+    ],
+    [
+      "Jermaine Johnson II",
+      "REDGE",
+      "51",
+      "28",
+      "76",
+      "Normal"
+    ],
+    [
+      "Malcolm Roach",
+      "DT",
+      "98",
+      "29",
+      "76",
+      "Normal"
+    ],
+    [
+      "Adetomiwa Adebawore",
+      "DT",
+      "95",
+      "26",
+      "75",
+      "Normal"
+    ],
+    [
+      "Myles Murphy",
+      "LEDGE",
+      "99",
+      "25",
+      "74",
+      "Star"
+    ],
+    [
+      "Micheal Clemons",
+      "LEDGE",
+      "72",
+      "30",
+      "71",
+      "Normal"
+    ],
+    [
+      "Caden Curry",
+      "LEDGE",
+      "55",
+      "24",
+      "71",
+      "Normal"
+    ],
+    [
+      "Elijah Chatman",
+      "DT",
+      "92",
+      "26",
+      "71",
+      "Normal"
+    ],
+    [
+      "George Gumbs Jr.",
+      "REDGE",
+      "52",
+      "24",
+      "70",
+      "Normal"
+    ],
+    [
+      "Danny Stutsman",
+      "MIKE",
+      "29",
+      "24",
+      "75",
+      "Normal"
+    ],
+    [
+      "CJ Allen",
+      "WILL",
+      "53",
+      "22",
+      "74",
+      "Star"
+    ],
+    [
+      "Bryce Boettcher",
+      "WILL",
+      "50",
+      "25",
+      "69",
+      "Normal"
+    ],
+    [
+      "Jaylon Carlies",
+      "WILL",
+      "57",
+      "25",
+      "69",
+      "Normal"
+    ],
+    [
+      "Tahj Chambers",
+      "MIKE",
+      "44",
+      "27",
+      "62",
+      "Normal"
+    ],
+    [
+      "Cooper DeJean",
+      "CB",
+      "36",
+      "24",
+      "84",
+      "Star"
+    ],
+    [
+      "Justin Walley",
+      "CB",
+      "27",
+      "24",
+      "74",
+      "Star"
+    ],
+    [
+      "Nehemiah Pritchett",
+      "CB",
+      "28",
+      "26",
+      "74",
+      "Normal"
+    ],
+    [
+      "Shemar Bartholomew",
+      "CB",
+      "31",
+      "27",
+      "67",
+      "Normal"
+    ],
+    [
+      "Kapena Gushiken",
+      "CB",
+      "34",
+      "25",
+      "65",
+      "Normal"
+    ],
+    [
+      "Natrone Brooks",
+      "CB",
+      "40",
+      "27",
+      "63",
+      "Normal"
+    ],
+    [
+      "Evan Williams",
+      "FS",
+      "37",
+      "26",
+      "87",
+      "Star"
+    ],
+    [
+      "Ty Okada",
+      "FS",
+      "39",
+      "28",
+      "75",
+      "Normal"
+    ],
+    [
+      "A.J. Haulcy",
+      "SS",
+      "25",
+      "23",
+      "74",
+      "Star"
+    ],
+    [
+      "Daniel Scott",
+      "FS",
+      "32",
+      "28",
+      "68",
+      "Normal"
+    ],
+    [
+      "Hunter Wohler",
+      "SS",
+      "30",
+      "24",
+      "65",
+      "Normal"
+    ],
+    [
+      "Trey Washington",
+      "FS",
+      "41",
+      "24",
+      "62",
+      "Normal"
+    ],
+    [
+      "Spencer Shrader",
+      "K",
+      "3",
+      "28",
+      "84",
+      "Normal"
+    ],
+    [
+      "Rigoberto Sanchez",
+      "P",
+      "8",
+      "32",
+      "83",
+      "Star"
+    ],
+    [
+      "Luke Rhodes",
+      "LS",
+      "46",
+      "34",
+      "76",
+      "Normal"
+    ]
+  ],
+  "draft_night_trades": [
+    {
+      "partner": "Arizona",
+      "receives": "2027 #8",
+      "sends": "2027 #11 and #68; 2028 fifth (origin unconfirmed); Myles Murphy; Micheal Clemons"
+    },
+    {
+      "partner": "Seattle",
+      "receives": "2028 SEA R1; #55; #214; 2029 seventh",
+      "sends": "#22"
+    }
+  ],
+  "draft_selections": [
+    [
+      "2",
+      "Drew Mestemaker",
+      "QB",
+      "76",
+      "17",
+      "B"
+    ],
+    [
+      "8",
+      "Dylan Stewart",
+      "LEDGE",
+      "80",
+      "2",
+      "A−"
+    ],
+    [
+      "44",
+      "David Stone",
+      "DT",
+      "74",
+      "65",
+      "B−"
+    ],
+    [
+      "55",
+      "Cam Coleman",
+      "WR",
+      "75",
+      "27",
+      "B"
+    ],
+    [
+      "117",
+      "Austin Siereveld",
+      "LT",
+      "71",
+      "118",
+      "C"
+    ],
+    [
+      "149",
+      "Nyck Harbor",
+      "WR",
+      "68",
+      "200",
+      "C−"
+    ],
+    [
+      "177",
+      "Brendan Sorsby",
+      "QB",
+      "69",
+      "N/A*",
+      "N/A*"
+    ],
+    [
+      "205",
+      "Ben Roberts",
+      "MIKE",
+      "67",
+      "252",
+      "C+"
+    ],
+    [
+      "214",
+      "Terrance Carter Jr.",
+      "FB",
+      "70",
+      "126",
+      "C"
+    ]
+  ],
+  "remaining_2027_picks": [],
+  "first_round_2028_origins": [
+    "Oklahoma City",
+    "Las Vegas",
+    "Seattle"
+  ],
+  "pre_draft_finance": {
+    "cap_space_m": 118.49,
+    "dead_cap_m": 33.61,
+    "rookie_reserve_m": 33.96,
+    "team_ovr": 80,
+    "offense_ovr": 81,
+    "defense_ovr": 80,
+    "finance_count": 58,
+    "roster_header_count": 64,
+    "pickens_madden_contract_total_m": 28.48,
+    "pickens_madden_years": 3
+  },
+  "pre_draft_inventory": {
+    "2027": [
+      [
+        "1",
+        "2",
+        "Miami"
+      ],
+      [
+        "1",
+        "11",
+        "Las Vegas"
+      ],
+      [
+        "1",
+        "22",
+        "Seattle"
+      ],
+      [
+        "2",
+        "44",
+        "Las Vegas"
+      ],
+      [
+        "3",
+        "68",
+        "New Orleans"
+      ],
+      [
+        "4",
+        "117",
+        "Kansas City"
+      ],
+      [
+        "5",
+        "149",
+        "Kansas City"
+      ],
+      [
+        "6",
+        "177",
+        "Baltimore"
+      ],
+      [
+        "7",
+        "205",
+        "Oklahoma City"
+      ]
+    ],
+    "2028": [
+      [
+        "1",
+        "1",
+        "Las Vegas"
+      ],
+      [
+        "1",
+        "16",
+        "Oklahoma City"
+      ],
+      [
+        "2",
+        "33",
+        "Las Vegas"
+      ],
+      [
+        "3",
+        "80",
+        "Oklahoma City"
+      ],
+      [
+        "3",
+        "96",
+        "Seattle"
+      ],
+      [
+        "4",
+        "112",
+        "Oklahoma City"
+      ],
+      [
+        "5",
+        "146",
+        "Minnesota"
+      ],
+      [
+        "5",
+        "160",
+        "Seattle"
+      ],
+      [
+        "7",
+        "212",
+        "Green Bay"
+      ]
+    ],
+    "2029": [
+      [
+        "1",
+        "16",
+        "Oklahoma City"
+      ],
+      [
+        "2",
+        "48",
+        "Oklahoma City"
+      ],
+      [
+        "3",
+        "80",
+        "Oklahoma City"
+      ],
+      [
+        "5",
+        "144",
+        "Oklahoma City"
+      ],
+      [
+        "6",
+        "176",
+        "Oklahoma City"
+      ],
+      [
+        "7",
+        "210",
+        "Minnesota"
+      ]
+    ]
+  },
+  "post_draft_cap_space_m": 166,
+  "rookie_contracts": [
+    [
+      "Mestemaker",
+      "4 years",
+      "$17.60",
+      "$33.60",
+      "$51.20"
+    ],
+    [
+      "Stewart",
+      "4 years",
+      "$12.00",
+      "$18.60",
+      "$30.60"
+    ],
+    [
+      "Stone",
+      "4 years",
+      "$6.76",
+      "$4.40",
+      "$11.16"
+    ],
+    [
+      "Coleman",
+      "4 years",
+      "$6.04",
+      "$2.56",
+      "$8.60"
+    ],
+    [
+      "Siereveld",
+      "4 years",
+      "$4.64",
+      "$1.12",
+      "$5.76"
+    ],
+    [
+      "Harbor",
+      "4 years",
+      "$4.64",
+      "$0.48",
+      "$5.12"
+    ],
+    [
+      "Sorsby",
+      "4 years",
+      "$4.64",
+      "$0.32",
+      "$4.96"
+    ],
+    [
+      "Roberts",
+      "4 years",
+      "$4.64",
+      "$0.24",
+      "$4.88"
+    ],
+    [
+      "Carter Jr.",
+      "4 years",
+      "$4.64",
+      "$0.16",
+      "$4.80"
+    ],
+    [
+      "Total",
+      "",
+      "$65.60",
+      "$61.48",
+      "$127.08"
+    ]
+  ],
+  "future_draft_inventory": {
+    "2028": [
+      [
+        "1",
+        "Oklahoma City"
+      ],
+      [
+        "1",
+        "Las Vegas"
+      ],
+      [
+        "1",
+        "Seattle"
+      ],
+      [
+        "2",
+        "Las Vegas"
+      ],
+      [
+        "3",
+        "Oklahoma City"
+      ],
+      [
+        "3",
+        "Seattle"
+      ],
+      [
+        "4",
+        "Oklahoma City"
+      ],
+      [
+        "5",
+        "Seattle or Minnesota — reconciliation required"
+      ],
+      [
+        "7",
+        "Green Bay"
+      ]
+    ],
+    "2029": [
+      [
+        "1",
+        "Oklahoma City"
+      ],
+      [
+        "2",
+        "Oklahoma City"
+      ],
+      [
+        "3",
+        "Oklahoma City"
+      ],
+      [
+        "5",
+        "Oklahoma City"
+      ],
+      [
+        "6",
+        "Oklahoma City"
+      ],
+      [
+        "7",
+        "Minnesota"
+      ],
+      [
+        "7",
+        "Seattle"
+      ]
+    ]
+  },
+  "additional_post_draft_reported_personnel": [
+    [
+      "Riley Leonard",
+      "QB",
+      "—",
+      "—",
+      "67",
+      "Unconfirmed"
+    ],
+    [
+      "DJ Turner II",
+      "CB",
+      "—",
+      "—",
+      "84",
+      "Unconfirmed"
+    ],
+    [
+      "Ivan Pace Jr.",
+      "MIKE",
+      "—",
+      "—",
+      "74",
+      "Unconfirmed"
+    ],
+    [
+      "Noah Sewell",
+      "SAM",
+      "—",
+      "—",
+      "70",
+      "Unconfirmed"
+    ],
+    [
+      "Daniel Faalele",
+      "OL",
+      "—",
+      "—",
+      "—",
+      "Unconfirmed"
+    ],
+    [
+      "Juice Scruggs",
+      "C",
+      "—",
+      "—",
+      "—",
+      "Unconfirmed"
+    ]
+  ],
+  "rookie_development_traits": "Unconfirmed"
 }
