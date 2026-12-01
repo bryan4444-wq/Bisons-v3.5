@@ -1,5 +1,5 @@
 {
-  "checkpoint": "2027-09-13 · Week 1 final",
+  "checkpoint": "2027-10-25 · Oct. 25 acquisitions announced",
   "team": "Oklahoma City Bisons",
   "record": {
     "wins": 8,
@@ -465,6 +465,36 @@
   "roster_status": "Projected post-draft personnel; reconciliation pending",
   "original_2027_first_round_pick_holder": "New York Jets",
   "news": [
+    {
+      "date": "2027-10-25",
+      "title": "Oklahoma City Won by One. Then It Declared War on the Trenches.",
+      "url": "week7-recap.html"
+    },
+    {
+      "date": "2027-10-18",
+      "title": "The Bisons Found Their Quarterback. Now They Need to Protect Him.",
+      "url": "week6-recap.html"
+    },
+    {
+      "date": "2027-10-11",
+      "title": "Oklahoma City Rediscovered Its Identity. Now Comes the Real Test.",
+      "url": "week5-recap.html"
+    },
+    {
+      "date": "2027-10-03",
+      "title": "Eight Quarters Without a Touchdown: The Bisons Have an Identity Crisis",
+      "url": "week4-recap.html"
+    },
+    {
+      "date": "2027-09-26",
+      "title": "The Illusion of Dominance: Bisons Humbled in Foxborough",
+      "url": "week3-recap.html"
+    },
+    {
+      "date": "2027-09-19",
+      "title": "Sleepless in Seattle: Bisons Improve to 2–0",
+      "url": "week2-recap.html"
+    },
     {
       "date": "2027-09-13",
       "title": "Patricia Nguyen — Permanent Memorial",
@@ -1217,10 +1247,10 @@
     "richardson_rushing_td": 1,
     "kicker": null
   },
-  "website_release": "3.6.1",
+  "website_release": "3.6.3",
   "current_regular_season_record": {
-    "wins": 1,
-    "losses": 0
+    "wins": 4,
+    "losses": 3
   },
   "confirmed_2027_offseason_transactions": [],
   "reported_2027_trade_agreements": [
@@ -2017,9 +2047,7 @@
   ],
   "remaining_2027_picks": [],
   "first_round_2028_origins": [
-    "Oklahoma City",
-    "Las Vegas",
-    "Seattle"
+    "Oklahoma City"
   ],
   "pre_draft_finance": {
     "cap_space_m": 118.49,
@@ -2241,18 +2269,6 @@
         "Oklahoma City"
       ],
       [
-        "1",
-        "Las Vegas"
-      ],
-      [
-        "1",
-        "Seattle"
-      ],
-      [
-        "2",
-        "Las Vegas"
-      ],
-      [
         "3",
         "Oklahoma City"
       ],
@@ -2271,6 +2287,10 @@
       [
         "7",
         "Green Bay"
+      ],
+      [
+        "5",
+        "Los Angeles Chargers"
       ]
     ],
     "2029": [
@@ -2301,6 +2321,10 @@
       [
         "7",
         "Seattle"
+      ],
+      [
+        "3",
+        "Detroit"
       ]
     ]
   },
@@ -2310,7 +2334,7 @@
     "offense": 88,
     "defense": 85
   },
-  "cap_space_m": 173.75,
+  "cap_space_m": 168.73,
   "active_roster_count": 53,
   "active_roster_visible": [
     [
@@ -3869,9 +3893,7 @@
     ]
   ],
   "future_first_round_2028": [
-    "OKC",
-    "LV",
-    "SEA"
+    "OKC"
   ],
   "week1": {
     "opponent": "Jacksonville",
@@ -4361,47 +4383,2256 @@
       "score": 43,
       "opponent_score": 17,
       "result": "W"
+    },
+    {
+      "week": 2,
+      "opponent": "Seattle Seahawks",
+      "home": false,
+      "score": 32,
+      "opponent_score": 24,
+      "result": "W"
+    },
+    {
+      "week": 3,
+      "opponent": "New England Patriots",
+      "home": false,
+      "score": 6,
+      "opponent_score": 43,
+      "result": "L"
+    },
+    {
+      "week": 4,
+      "opponent": "Pittsburgh Steelers",
+      "home": true,
+      "score": 9,
+      "opponent_score": 26,
+      "result": "L"
+    },
+    {
+      "week": 5,
+      "opponent": "Jacksonville Jaguars",
+      "home": false,
+      "score": 22,
+      "opponent_score": 13,
+      "result": "W"
+    },
+    {
+      "week": 6,
+      "opponent": "Houston Texans",
+      "home": true,
+      "score": 24,
+      "opponent_score": 27,
+      "result": "L"
+    },
+    {
+      "week": 7,
+      "opponent": "Tennessee Titans",
+      "home": false,
+      "score": 17,
+      "opponent_score": 16,
+      "result": "W"
     }
   ],
   "afc_south_standings": [
     [
-      "Oklahoma City",
-      1,
-      0,
-      0,
-      "1.000",
-      "—"
-    ],
-    [
       "Houston",
-      1,
+      6,
       0,
       0,
       "1.000",
       "—"
     ],
     [
-      "Jacksonville",
+      "Oklahoma City",
+      4,
+      3,
       0,
-      1,
-      0,
-      ".000",
-      1
+      ".571",
+      2.5
     ],
     [
       "Tennessee",
-      0,
       1,
+      5,
       0,
-      ".000",
-      1
+      ".167",
+      5
+    ],
+    [
+      "Jacksonville",
+      1,
+      6,
+      0,
+      ".143",
+      5.5
     ]
   ],
   "next_game": {
-    "week": 2,
-    "opponent": "Seattle Seahawks",
+    "week": 8,
+    "opponent": "New Orleans Saints",
     "away": true,
-    "kickoff": "Sun 4:05 PM",
-    "opponent_record": "1–0"
+    "kickoff": "Sun 1:00 PM",
+    "opponent_record": "3–3"
+  },
+  "week2": {
+    "opponent": "Seattle",
+    "score": 32,
+    "opponent_score": 24,
+    "quarters": [
+      [
+        "Oklahoma City",
+        10,
+        9,
+        7,
+        6,
+        32
+      ],
+      [
+        "Seattle",
+        7,
+        7,
+        3,
+        7,
+        24
+      ]
+    ],
+    "team_stats": [
+      [
+        "Offensive yards",
+        490,
+        371
+      ],
+      [
+        "Rushing yards",
+        357,
+        38
+      ],
+      [
+        "Net passing yards (gamecast)",
+        133,
+        333
+      ],
+      [
+        "First downs",
+        28,
+        19
+      ],
+      [
+        "Total plays",
+        77,
+        59
+      ],
+      [
+        "Third downs",
+        "5/14",
+        "3/11"
+      ],
+      [
+        "Fourth downs",
+        "1/1",
+        "0/1"
+      ],
+      [
+        "Sacks (box score)",
+        4,
+        4
+      ],
+      [
+        "Interceptions thrown",
+        1,
+        0
+      ],
+      [
+        "Time of possession",
+        "33:23",
+        "18:37"
+      ]
+    ],
+    "passing": [
+      [
+        "Drew Mestemaker",
+        "16/31",
+        167,
+        5.4,
+        1,
+        1,
+        4,
+        64.9
+      ],
+      [
+        "Sam Darnold",
+        "28/43",
+        333,
+        7.7,
+        2,
+        0,
+        4,
+        104.1
+      ]
+    ],
+    "rushing": [
+      [
+        "Ashton Jeanty",
+        16,
+        147,
+        9.2,
+        0,
+        33,
+        2,
+        5
+      ],
+      [
+        "De’Von Achane",
+        13,
+        137,
+        10.5,
+        1,
+        28,
+        3,
+        1
+      ],
+      [
+        "Abu Sama III",
+        10,
+        58,
+        5.8,
+        0,
+        15,
+        0,
+        4
+      ],
+      [
+        "Terrance Carter Jr.",
+        2,
+        16,
+        8,
+        0,
+        11,
+        0,
+        0
+      ],
+      [
+        "Drew Mestemaker",
+        1,
+        -1,
+        -1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        "Team",
+        42,
+        357,
+        8.5,
+        1,
+        33,
+        5,
+        10
+      ]
+    ],
+    "receiving": [
+      [
+        "George Pickens",
+        2,
+        64,
+        32,
+        0,
+        42,
+        6
+      ],
+      [
+        "Cam Coleman",
+        4,
+        33,
+        8.3,
+        0,
+        13,
+        13
+      ],
+      [
+        "Isaiah Sategna",
+        1,
+        20,
+        20,
+        0,
+        20,
+        5
+      ],
+      [
+        "De’Von Achane",
+        2,
+        19,
+        9.5,
+        0,
+        12,
+        25
+      ],
+      [
+        "Ashton Jeanty",
+        4,
+        13,
+        3.3,
+        1,
+        7,
+        18
+      ],
+      [
+        "Tyler Warren",
+        1,
+        11,
+        11,
+        0,
+        11,
+        7
+      ],
+      [
+        "Chig Okonkwo",
+        1,
+        5,
+        5,
+        0,
+        5,
+        0
+      ],
+      [
+        "Isaac TeSlaa",
+        1,
+        2,
+        2,
+        0,
+        2,
+        0
+      ],
+      [
+        "Team",
+        16,
+        167,
+        10.4,
+        1,
+        42,
+        74
+      ]
+    ],
+    "defense": [
+      [
+        "Danny Stutsman",
+        9,
+        7,
+        2,
+        0,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        "A.J. Haulcy",
+        7,
+        5,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        "Nolan Smith Jr.",
+        6,
+        5,
+        1,
+        2,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        "CJ Allen",
+        5,
+        4,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        "Justin Walley",
+        5,
+        5,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        "Malcolm Roach",
+        4,
+        2,
+        2,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        "DJ Turner II",
+        4,
+        3,
+        1,
+        0.5,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        "Evan Williams",
+        4,
+        1,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        "Cooper DeJean",
+        2,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        "Dylan Stewart",
+        2,
+        2,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        "David Stone",
+        2,
+        0,
+        2,
+        0.5,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        "Jay Green",
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        "Bryce Boettcher",
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        "Braden Fiske",
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        "Ty Okada",
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        "Team",
+        55,
+        39,
+        16,
+        4,
+        4,
+        0,
+        4,
+        1,
+        0,
+        0
+      ]
+    ],
+    "player_of_game": "Ashton Jeanty",
+    "special_teams": {
+      "Shrader": {
+        "FG": "6/6",
+        "long": 58,
+        "XP": "2/2",
+        "points": 20
+      },
+      "Sanchez": {
+        "punts": 2,
+        "yards": 94
+      },
+      "TeSlaa": {
+        "KR_yards": 28,
+        "PR_yards": 16
+      }
+    }
+  },
+  "injuries": [
+    [
+      "Bernhard Raimann",
+      "Broken wrist",
+      "IR",
+      7,
+      "Week 15"
+    ]
+  ],
+  "season_statistics": {
+    "points_for": 153,
+    "points_against": 166,
+    "rush_yards": 1281,
+    "net_pass_yards_displayed": 1041,
+    "offensive_yards": 2322,
+    "rush": [
+      [
+        "De'Von Achane",
+        108,
+        722,
+        6.7,
+        3
+      ],
+      [
+        "Ashton Jeanty",
+        73,
+        413,
+        5.7,
+        2
+      ],
+      [
+        "Abu Sama III",
+        19,
+        114,
+        6.0,
+        1
+      ],
+      [
+        "Terrance Carter Jr.",
+        5,
+        22,
+        4.4,
+        0
+      ],
+      [
+        "Drew Mestemaker",
+        13,
+        11,
+        0.8,
+        0
+      ],
+      [
+        "Brendan Sorsby",
+        1,
+        -1,
+        -1.0,
+        0
+      ]
+    ],
+    "receiving": [
+      [
+        "Cam Coleman",
+        18,
+        187,
+        0
+      ],
+      [
+        "George Pickens",
+        9,
+        161,
+        1
+      ],
+      [
+        "Nyck Harbor",
+        6,
+        106,
+        1
+      ],
+      [
+        "De'Von Achane",
+        13,
+        74,
+        0
+      ],
+      [
+        "Tyler Warren",
+        6,
+        46,
+        0
+      ],
+      [
+        "Chig Okonkwo",
+        5,
+        26,
+        0
+      ],
+      [
+        "Isaac TeSlaa",
+        3,
+        26,
+        0
+      ],
+      [
+        "Isaiah Sategna",
+        1,
+        20,
+        0
+      ],
+      [
+        "Brody Foley",
+        1,
+        13,
+        0
+      ],
+      [
+        "Ashton Jeanty",
+        4,
+        13,
+        1
+      ]
+    ],
+    "defense": [
+      [
+        "Danny Stutsman",
+        31,
+        0,
+        1,
+        0,
+        2,
+        1,
+        0
+      ],
+      [
+        "A.J. Haulcy",
+        22,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        "CJ Allen",
+        19,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      [
+        "Justin Walley",
+        18,
+        0,
+        0,
+        1,
+        2,
+        0,
+        0
+      ],
+      [
+        "Evan Williams",
+        16,
+        0,
+        0,
+        0,
+        3,
+        0,
+        0
+      ],
+      [
+        "DJ Turner II",
+        15,
+        0.5,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        "Nolan Smith Jr.",
+        15,
+        3.5,
+        2,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        "Malcolm Roach",
+        12,
+        2.5,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        "Dylan Stewart",
+        12,
+        1.5,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        "David Stone",
+        11,
+        1.5,
+        2,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        "Jermaine Johnson II",
+        9,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        "Cooper DeJean",
+        8,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        "Braden Fiske",
+        7,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        "Ivan Pace Jr.",
+        7,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        "Ty Okada",
+        6,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        "Caden Curry",
+        5,
+        0.5,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        "Nehemiah Pritchett",
+        5,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        "Noah Sewell",
+        5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        "Jay Green",
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        "Deshaun Lee",
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        "Adetomiwa Adebawore",
+        3,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        "Bryce Boettcher",
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        "Ben Roberts",
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "defense_partial": true,
+    "Mestemaker": {
+      "completions": 99,
+      "attempts": 197,
+      "yards": 1106,
+      "TD": 7,
+      "INT": 7,
+      "sacks_through_week4": 12,
+      "rating_through_week4": 58.5
+    },
+    "receiving_defense_totals_through_week": 4
+  },
+  "week3": {
+    "opponent": "New England",
+    "score": 6,
+    "opponent_score": 43,
+    "quarters": [
+      [
+        "Oklahoma City",
+        0,
+        6,
+        0,
+        0,
+        6
+      ],
+      [
+        "New England",
+        0,
+        20,
+        6,
+        17,
+        43
+      ]
+    ],
+    "team_stats": [
+      [
+        "Offensive yards",
+        151,
+        393
+      ],
+      [
+        "Rushing yards",
+        63,
+        181
+      ],
+      [
+        "Passing yards (displayed)",
+        88,
+        212
+      ],
+      [
+        "First downs",
+        9,
+        20
+      ],
+      [
+        "Total plays",
+        44,
+        75
+      ],
+      [
+        "Third downs",
+        "1/10",
+        "9/18"
+      ],
+      [
+        "Fourth downs",
+        "0/3",
+        "1/1"
+      ],
+      [
+        "Interceptions thrown",
+        1,
+        0
+      ],
+      [
+        "Time of possession",
+        "21:17",
+        "38:43"
+      ]
+    ],
+    "passing": [
+      [
+        "Drew Mestemaker",
+        "11/25",
+        88,
+        3.5,
+        0,
+        1,
+        3,
+        36.8
+      ],
+      [
+        "Drake Maye",
+        "23/33",
+        212,
+        6.4,
+        2,
+        0,
+        0,
+        107.1
+      ]
+    ],
+    "rushing": [
+      [
+        "De’Von Achane",
+        11,
+        55,
+        5,
+        0,
+        17,
+        0,
+        3
+      ],
+      [
+        "Drew Mestemaker",
+        4,
+        6,
+        1.5,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        "Ashton Jeanty",
+        1,
+        2,
+        2,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        "Team",
+        16,
+        63,
+        3.9,
+        0,
+        17,
+        0,
+        3
+      ]
+    ],
+    "receiving": [
+      [
+        "Cam Coleman",
+        3,
+        41,
+        13.7,
+        0,
+        15,
+        6
+      ],
+      [
+        "Nyck Harbor",
+        2,
+        26,
+        13,
+        0,
+        23,
+        6
+      ],
+      [
+        "George Pickens",
+        1,
+        16,
+        16,
+        0,
+        16,
+        3
+      ],
+      [
+        "Isaac TeSlaa",
+        1,
+        9,
+        9,
+        0,
+        9,
+        4
+      ],
+      [
+        "Chig Okonkwo",
+        1,
+        5,
+        5,
+        0,
+        5,
+        4
+      ],
+      [
+        "De’Von Achane",
+        3,
+        -9,
+        -3,
+        0,
+        0,
+        8
+      ],
+      [
+        "Team",
+        11,
+        88,
+        8,
+        0,
+        23,
+        31
+      ]
+    ],
+    "defense": [
+      [
+        "Danny Stutsman",
+        9,
+        8,
+        1,
+        0,
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        "Justin Walley",
+        7,
+        4,
+        3,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        "CJ Allen",
+        5,
+        4,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        "Jermaine Johnson II",
+        5,
+        3,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        "DJ Turner II",
+        4,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        "Evan Williams",
+        4,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        "Dylan Stewart",
+        4,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        "Cooper DeJean",
+        3,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        "A.J. Haulcy",
+        3,
+        2,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        "Ty Okada",
+        3,
+        2,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        "David Stone",
+        3,
+        2,
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        "Deshaun Lee",
+        3,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        "Caden Curry",
+        2,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        "Ivan Pace Jr.",
+        2,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        "Malcolm Roach",
+        2,
+        2,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        "Nolan Smith Jr.",
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        "Adetomiwa Adebawore",
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        "Nehemiah Pritchett",
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        "Noah Sewell",
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        "Ben Roberts",
+        1,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    ],
+    "defense_partial": true,
+    "player_of_game": "Drake Maye"
+  },
+  "week4": {
+    "opponent": "Pittsburgh",
+    "score": 9,
+    "opponent_score": 26,
+    "quarters": [
+      [
+        "Pittsburgh",
+        7,
+        3,
+        6,
+        10,
+        26
+      ],
+      [
+        "Oklahoma City",
+        0,
+        6,
+        3,
+        0,
+        9
+      ]
+    ],
+    "team_stats": [
+      [
+        "Offensive yards",
+        305,
+        338
+      ],
+      [
+        "Rushing yards",
+        107,
+        135
+      ],
+      [
+        "Passing yards (displayed)",
+        198,
+        203
+      ],
+      [
+        "First downs",
+        18,
+        14
+      ],
+      [
+        "Total plays",
+        65,
+        64
+      ],
+      [
+        "Third downs",
+        "2/13",
+        "9/18"
+      ],
+      [
+        "Fourth downs",
+        "2/3",
+        "0/0"
+      ],
+      [
+        "Interceptions thrown",
+        2,
+        0
+      ],
+      [
+        "Sacks (box score)",
+        5,
+        4
+      ],
+      [
+        "Time of possession",
+        "27:00",
+        "33:00"
+      ]
+    ],
+    "passing": [
+      [
+        "Drew Mestemaker",
+        "22/43",
+        198,
+        4.6,
+        0,
+        2,
+        4,
+        44.5
+      ],
+      [
+        "Kyler Murray",
+        "18/31",
+        203,
+        6.5,
+        2,
+        0,
+        5,
+        99.3
+      ]
+    ],
+    "rushing": [
+      [
+        "De’Von Achane",
+        11,
+        98,
+        8.9,
+        0,
+        18,
+        0,
+        6
+      ],
+      [
+        "Ashton Jeanty",
+        6,
+        8,
+        1.3,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        "Drew Mestemaker",
+        1,
+        1,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        "Team",
+        18,
+        107,
+        5.9,
+        0,
+        18,
+        0,
+        6
+      ]
+    ],
+    "receiving": [
+      [
+        "George Pickens",
+        4,
+        63,
+        15.8,
+        0,
+        22,
+        13
+      ],
+      [
+        "Cam Coleman",
+        5,
+        46,
+        9.2,
+        0,
+        19,
+        11
+      ],
+      [
+        "Tyler Warren",
+        4,
+        32,
+        8,
+        0,
+        16,
+        11
+      ],
+      [
+        "De’Von Achane",
+        5,
+        29,
+        5.8,
+        0,
+        29,
+        38
+      ],
+      [
+        "Nyck Harbor",
+        1,
+        17,
+        17,
+        0,
+        17,
+        2
+      ],
+      [
+        "Isaac TeSlaa",
+        1,
+        15,
+        15,
+        0,
+        15,
+        4
+      ],
+      [
+        "Ashton Jeanty",
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        "Chig Okonkwo",
+        2,
+        -4,
+        -2,
+        0,
+        0,
+        5
+      ],
+      [
+        "Team",
+        22,
+        198,
+        9,
+        0,
+        29,
+        84
+      ]
+    ],
+    "defense": [
+      [
+        "Danny Stutsman",
+        8,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        "A.J. Haulcy",
+        7,
+        6,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        "Dylan Stewart",
+        6,
+        4,
+        2,
+        1.5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        "Jermaine Johnson II",
+        4,
+        3,
+        1,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        "Evan Williams",
+        4,
+        1,
+        3,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        "David Stone",
+        4,
+        4,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        "Ivan Pace Jr.",
+        3,
+        2,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        "Nehemiah Pritchett",
+        3,
+        2,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        "Noah Sewell",
+        3,
+        2,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        "Nolan Smith Jr.",
+        3,
+        2,
+        1,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        "Justin Walley",
+        3,
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        "Adetomiwa Adebawore",
+        2,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        "CJ Allen",
+        2,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        "Caden Curry",
+        2,
+        1,
+        1,
+        0.5,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        "Cooper DeJean",
+        2,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        "Ty Okada",
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        "Malcolm Roach",
+        2,
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        "DJ Turner II",
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        "Jay Green",
+        1,
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        "Team",
+        62,
+        46,
+        16,
+        5,
+        0,
+        0,
+        4,
+        2,
+        0,
+        0
+      ]
+    ],
+    "player_of_game": "Kyler Murray"
+  },
+  "week5": {
+    "opponent": "Jacksonville",
+    "score": 22,
+    "opponent_score": 13,
+    "quarters": [
+      [
+        "Oklahoma City",
+        3,
+        13,
+        3,
+        3,
+        22
+      ],
+      [
+        "Jacksonville",
+        0,
+        6,
+        7,
+        0,
+        13
+      ]
+    ],
+    "team_stats": [
+      [
+        "Offensive yards",
+        349,
+        348
+      ],
+      [
+        "Rushing yards",
+        234,
+        129
+      ],
+      [
+        "Net passing yards",
+        115,
+        219
+      ],
+      [
+        "Third downs",
+        "3/13",
+        "6/15"
+      ],
+      [
+        "Turnovers",
+        1,
+        1
+      ],
+      [
+        "Time of possession",
+        "28:07",
+        "23:53"
+      ]
+    ],
+    "passing_highlights": [
+      [
+        "Drew Mestemaker",
+        "9/19",
+        134,
+        0,
+        1
+      ]
+    ],
+    "rushing_complete": [
+      [
+        "De’Von Achane",
+        27,
+        168,
+        1
+      ],
+      [
+        "Ashton Jeanty",
+        14,
+        66,
+        0
+      ]
+    ],
+    "receiving_highlights": [
+      [
+        "Nyck Harbor",
+        2,
+        63,
+        53
+      ],
+      [
+        "De’Von Achane",
+        "—",
+        4,
+        "—"
+      ]
+    ],
+    "defensive_highlights": [
+      [
+        "Danny Stutsman",
+        12,
+        0.5,
+        "—",
+        1,
+        "—"
+      ],
+      [
+        "Dylan Stewart",
+        9,
+        "—",
+        2,
+        "—",
+        "—"
+      ],
+      [
+        "David Stone",
+        6,
+        0.5,
+        "—",
+        "—",
+        "—"
+      ],
+      [
+        "Cooper DeJean",
+        4,
+        "—",
+        1,
+        1,
+        1
+      ],
+      [
+        "Justin Walley",
+        4,
+        "—",
+        "—",
+        3,
+        "—"
+      ]
+    ],
+    "box_score_partial": true,
+    "player_of_game": "De'Von Achane"
+  },
+  "deadline_transactions": [
+    [
+      "Los Angeles Chargers",
+      "Rashawn Slater; 2028 fifth",
+      "Jalen Farmer; 2028 LV second"
+    ],
+    [
+      "Detroit Lions",
+      "Penei Sewell; 2029 third",
+      "Braxton Jones; Braden Fiske; 2028 LV first"
+    ],
+    [
+      "Seattle Seahawks",
+      "Byron Murphy II",
+      "Malcolm Roach; 2028 SEA first"
+    ],
+    [
+      "Free agency",
+      "Kenny Clark",
+      "One year, $5 million"
+    ]
+  ],
+  "projected_offensive_line_after_raimann_return": [
+    [
+      "LT",
+      "Bernhard Raimann"
+    ],
+    [
+      "LG",
+      "Rashawn Slater"
+    ],
+    [
+      "C",
+      "Tanor Bortolini"
+    ],
+    [
+      "RG",
+      "Tyler Booker"
+    ],
+    [
+      "RT",
+      "Penei Sewell"
+    ]
+  ],
+  "current_2028_first_round": [
+    "Oklahoma City"
+  ],
+  "week6": {
+    "opponent": "Houston Texans",
+    "home": true,
+    "score": 24,
+    "opponent_score": 27,
+    "result": "L",
+    "quarters": [
+      [
+        "Houston",
+        7,
+        6,
+        8,
+        6,
+        27
+      ],
+      [
+        "Oklahoma City",
+        7,
+        14,
+        3,
+        0,
+        24
+      ]
+    ],
+    "team_stats": [
+      [
+        "Offensive yards",
+        319,
+        448
+      ],
+      [
+        "Rushing yards",
+        156,
+        92
+      ],
+      [
+        "Team passing yards (Gamecast)",
+        163,
+        356
+      ],
+      [
+        "First downs",
+        19,
+        22
+      ],
+      [
+        "Third downs",
+        "3/10",
+        "15/21"
+      ],
+      [
+        "Fourth downs",
+        "2/3",
+        "1/2"
+      ],
+      [
+        "Plays",
+        57,
+        79
+      ],
+      [
+        "Sacks recorded",
+        2,
+        3
+      ],
+      [
+        "Interceptions thrown",
+        2,
+        0
+      ],
+      [
+        "Possession",
+        "23:52",
+        "28:08"
+      ]
+    ],
+    "passing": [
+      [
+        "Drew Mestemaker",
+        "12/21",
+        184,
+        3,
+        2,
+        3,
+        86.2
+      ],
+      [
+        "C.J. Stroud",
+        "30/45",
+        356,
+        2,
+        0,
+        2,
+        105.4
+      ]
+    ],
+    "player_of_game": "C.J. Stroud"
+  },
+  "week7": {
+    "opponent": "Tennessee Titans",
+    "home": false,
+    "score": 17,
+    "opponent_score": 16,
+    "result": "W",
+    "quarters": [
+      [
+        "Oklahoma City",
+        3,
+        0,
+        14,
+        0,
+        17
+      ],
+      [
+        "Tennessee",
+        3,
+        10,
+        0,
+        3,
+        16
+      ]
+    ],
+    "team_stats": [
+      [
+        "Offensive yards",
+        231,
+        312
+      ],
+      [
+        "Rushing yards",
+        95,
+        142
+      ],
+      [
+        "Team passing yards (Gamecast)",
+        136,
+        170
+      ],
+      [
+        "First downs",
+        10,
+        15
+      ],
+      [
+        "Third downs",
+        "3/13",
+        "2/15"
+      ],
+      [
+        "Fourth downs",
+        "0/0",
+        "2/3"
+      ],
+      [
+        "Plays",
+        55,
+        64
+      ],
+      [
+        "Sacks recorded",
+        3,
+        2
+      ],
+      [
+        "Interceptions thrown",
+        0,
+        1
+      ],
+      [
+        "Possession",
+        "25:55",
+        "34:05"
+      ]
+    ],
+    "passing": [
+      [
+        "Drew Mestemaker",
+        "14/29",
+        136,
+        1,
+        0,
+        2,
+        73.3
+      ],
+      [
+        "Cam Ward",
+        "20/31",
+        170,
+        0,
+        1,
+        3,
+        65.3
+      ]
+    ],
+    "player_of_game": "Drew Mestemaker"
   }
 }
