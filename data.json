@@ -466,6 +466,11 @@
   "original_2027_first_round_pick_holder": "New York Jets",
   "news": [
     {
+      "date": "2027-12-01",
+      "title": "The Bisons’ Most Intriguing Fullback Prospect Already Owns the Team",
+      "url": "mercer-luong-hudl.html"
+    },
+    {
       "date": null,
       "week": 11,
       "title": "Three Incompletions on Thanksgiving",
@@ -4526,7 +4531,8 @@
     "opponent": "Buffalo Bills",
     "away": false,
     "kickoff": "Sun 1:00 PM",
-    "opponent_record": "7–4"
+    "opponent_record": "7–4",
+    "date": "2027-12-12"
   },
   "week2": {
     "opponent": "Seattle",
@@ -7100,5 +7106,11 @@
       ]
     ],
     "source_note": "The Thanksgiving final graphic shows 7–3. The postgame Gamecast and AFC South standings show 8–3. Turnover totals conflict across panels."
+  },
+  "story_checkpoint": {
+    "date": "2027-12-01",
+    "time": "12:46 PM CST",
+    "location": "Bisons HQ executive conference room",
+    "url": "continuity.html#wednesday-hq"
   }
 }
