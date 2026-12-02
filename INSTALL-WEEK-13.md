@@ -1,0 +1,1 @@
+Apply at the GitHub Pages repository root after the Dallas/Hudl patch. Preserve the assets directory. The Week 13 standings panel supplied shows AFC East only, so the earlier AFC South table remains labeled as a Week 11 snapshot. The supplied handoff ends mid-table. The winning streak table is completed from existing game results.

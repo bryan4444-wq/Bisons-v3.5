@@ -1,5 +1,5 @@
 {
-  "checkpoint": "Week 11 final · 2027 regular season",
+  "checkpoint": "2027-12-12 · Week 13 final",
   "team": "Oklahoma City Bisons",
   "record": {
     "wins": 8,
@@ -465,6 +465,11 @@
   "roster_status": "Projected post-draft personnel; reconciliation pending",
   "original_2027_first_round_pick_holder": "New York Jets",
   "news": [
+    {
+      "date": "2027-12-12",
+      "title": "Six Straight: The Bisons Win Ugly, and That Might Be Their Most Encouraging Sign Yet",
+      "url": "week13-recap.html"
+    },
     {
       "date": "2027-12-01",
       "title": "The Bisons’ Most Intriguing Fullback Prospect Already Owns the Team",
@@ -1274,9 +1279,9 @@
     "richardson_rushing_td": 1,
     "kicker": null
   },
-  "website_release": "3.6.5",
+  "website_release": "3.6.6",
   "current_regular_season_record": {
-    "wins": 8,
+    "wins": 9,
     "losses": 3
   },
   "confirmed_2027_offseason_transactions": [],
@@ -3092,7 +3097,7 @@
       14,
       "Home",
       "New York Jets",
-      "Sun 1:00 PM"
+      "Sun, Dec 19 · 1:00 PM"
     ],
     [
       15,
@@ -4490,6 +4495,14 @@
       "opponent_score": 3,
       "week": 11,
       "result": "W"
+    },
+    {
+      "week": 13,
+      "opponent": "Buffalo Bills",
+      "home": true,
+      "score": 24,
+      "opponent_score": 17,
+      "result": "W"
     }
   ],
   "afc_south_standings": [
@@ -4527,12 +4540,12 @@
     ]
   ],
   "next_game": {
-    "week": 13,
-    "opponent": "Buffalo Bills",
+    "week": 14,
+    "opponent": "New York Jets",
     "away": false,
     "kickoff": "Sun 1:00 PM",
-    "opponent_record": "7–4",
-    "date": "2027-12-12"
+    "date": "2027-12-19",
+    "opponent_record": "6–6"
   },
   "week2": {
     "opponent": "Seattle",
@@ -6827,7 +6840,7 @@
       6.5
     ]
   ],
-  "afc_south_standings_note": "Week 11 Madden standings snapshot.",
+  "afc_south_standings_note": "Historical standings snapshot through Week 11. Week 13 division standings are unavailable in the supplied screenshots.",
   "week10": {
     "opponent": "Tennessee Titans",
     "home": true,
@@ -7108,9 +7121,129 @@
     "source_note": "The Thanksgiving final graphic shows 7–3. The postgame Gamecast and AFC South standings show 8–3. Turnover totals conflict across panels."
   },
   "story_checkpoint": {
-    "date": "2027-12-01",
-    "time": "12:46 PM CST",
-    "location": "Bisons HQ executive conference room",
-    "url": "continuity.html#wednesday-hq"
+    "date": "2027-12-12",
+    "time": "3:48 PM CST",
+    "location": "Love’s Field executive corridor",
+    "url": "continuity.html#buffalo-week13"
+  },
+  "week13": {
+    "week": 13,
+    "opponent": "Buffalo Bills",
+    "home": true,
+    "score": 24,
+    "opponent_score": 17,
+    "result": "W",
+    "quarters": [
+      [
+        "Buffalo",
+        0,
+        14,
+        0,
+        3,
+        17
+      ],
+      [
+        "Oklahoma City",
+        3,
+        7,
+        7,
+        7,
+        24
+      ]
+    ],
+    "team_stats": [
+      [
+        "First downs",
+        13,
+        17
+      ],
+      [
+        "Third downs",
+        "6/15",
+        "2/12"
+      ],
+      [
+        "Fourth downs",
+        "0/0",
+        "3/3"
+      ],
+      [
+        "Offensive yards",
+        285,
+        309
+      ],
+      [
+        "Passing yards",
+        214,
+        146
+      ],
+      [
+        "Rushing yards",
+        71,
+        163
+      ],
+      [
+        "Sacks",
+        2,
+        3
+      ],
+      [
+        "Turnovers",
+        0,
+        1
+      ],
+      [
+        "Possession",
+        "30:17",
+        "29:43"
+      ]
+    ],
+    "passing": [
+      [
+        "Josh Allen",
+        "23/30",
+        214,
+        1,
+        0,
+        3
+      ],
+      [
+        "Drew Mestemaker",
+        "23/33",
+        146,
+        1,
+        1,
+        2
+      ]
+    ],
+    "rushing_highlights": [
+      [
+        "De’Von Achane",
+        15,
+        92,
+        0
+      ],
+      [
+        "Ashton Jeanty",
+        9,
+        69,
+        2
+      ],
+      [
+        "James Cook III",
+        14,
+        44,
+        0
+      ],
+      [
+        "Josh Allen",
+        8,
+        11,
+        0
+      ]
+    ],
+    "player_of_game": "Ashton Jeanty",
+    "recap": "week13-recap.html",
+    "box_score": "week13-box.html"
   }
 }
