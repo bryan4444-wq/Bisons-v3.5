@@ -1,5 +1,5 @@
 {
-  "checkpoint": "2027-11-07 · Week 9 final",
+  "checkpoint": "Week 11 final · 2027 regular season",
   "team": "Oklahoma City Bisons",
   "record": {
     "wins": 8,
@@ -465,6 +465,18 @@
   "roster_status": "Projected post-draft personnel; reconciliation pending",
   "original_2027_first_round_pick_holder": "New York Jets",
   "news": [
+    {
+      "date": null,
+      "week": 11,
+      "title": "Three Incompletions on Thanksgiving",
+      "url": "week11-recap.html"
+    },
+    {
+      "date": null,
+      "week": 10,
+      "title": "Eight Sacks and Nowhere to Go",
+      "url": "week10-recap.html"
+    },
     {
       "date": "2027-11-07",
       "title": "The Jersey Stayed Clean. The Offense Still Has Work to Do.",
@@ -1257,9 +1269,9 @@
     "richardson_rushing_td": 1,
     "kicker": null
   },
-  "website_release": "3.6.4",
+  "website_release": "3.6.5",
   "current_regular_season_record": {
-    "wins": 6,
+    "wins": 8,
     "losses": 3
   },
   "confirmed_2027_offseason_transactions": [],
@@ -3057,7 +3069,7 @@
       11,
       "Away",
       "Tampa Bay Buccaneers",
-      "Sun 1:00 PM"
+      "Thanksgiving"
     ],
     [
       12,
@@ -4457,48 +4469,64 @@
       "score": 23,
       "opponent_score": 17,
       "result": "W"
+    },
+    {
+      "opponent": "Tennessee Titans",
+      "home": true,
+      "score": 26,
+      "opponent_score": 11,
+      "week": 10,
+      "result": "W"
+    },
+    {
+      "opponent": "Tampa Bay Buccaneers",
+      "home": false,
+      "score": 41,
+      "opponent_score": 3,
+      "week": 11,
+      "result": "W"
     }
   ],
   "afc_south_standings": [
     [
       "Houston",
-      7,
-      1,
+      9,
+      2,
       0,
-      ".875",
+      ".818",
       null
     ],
     [
       "Oklahoma City",
-      6,
+      8,
       3,
       0,
-      ".667",
-      1.5
-    ],
-    [
-      "Tennessee",
-      1,
-      7,
-      0,
-      ".125",
-      6
+      ".727",
+      1
     ],
     [
       "Jacksonville",
-      null,
-      null,
-      null,
-      null,
-      null
+      3,
+      9,
+      0,
+      ".250",
+      6.5
+    ],
+    [
+      "Tennessee",
+      2,
+      9,
+      0,
+      ".182",
+      7
     ]
   ],
   "next_game": {
-    "week": 10,
-    "opponent": "Tennessee Titans",
+    "week": 13,
+    "opponent": "Buffalo Bills",
     "away": false,
     "kickoff": "Sun 1:00 PM",
-    "opponent_record": "1–7"
+    "opponent_record": "7–4"
   },
   "week2": {
     "opponent": "Seattle",
@@ -5339,7 +5367,8 @@
       "sacks_through_week4": 12,
       "rating_through_week4": 58.5
     },
-    "receiving_defense_totals_through_week": 4
+    "receiving_defense_totals_through_week": 4,
+    "through_week": 9
   },
   "week3": {
     "opponent": "New England",
@@ -6792,5 +6821,284 @@
       6.5
     ]
   ],
-  "afc_south_standings_note": "Week 9 Jacksonville record awaiting confirmation."
+  "afc_south_standings_note": "Week 11 Madden standings snapshot.",
+  "week10": {
+    "opponent": "Tennessee Titans",
+    "home": true,
+    "score": 26,
+    "opponent_score": 11,
+    "week": 10,
+    "result": "W",
+    "player_of_game": "De’Von Achane",
+    "recap": "week10-recap.html",
+    "box_score": "week10-box.html",
+    "quarters": [
+      [
+        "Oklahoma City",
+        14,
+        0,
+        3,
+        9,
+        26
+      ],
+      [
+        "Tennessee",
+        0,
+        3,
+        0,
+        8,
+        11
+      ]
+    ],
+    "team_stats": [
+      [
+        "First downs",
+        13,
+        14
+      ],
+      [
+        "Third down",
+        "3/14",
+        "1/14"
+      ],
+      [
+        "Fourth down",
+        "0/0",
+        "1/5"
+      ],
+      [
+        "Plays",
+        59,
+        68
+      ],
+      [
+        "Offensive yards",
+        298,
+        353
+      ],
+      [
+        "Rushing yards",
+        88,
+        24
+      ],
+      [
+        "Displayed passing yards",
+        210,
+        329
+      ],
+      [
+        "Sacks recorded",
+        8,
+        2
+      ],
+      [
+        "Possession",
+        "29:53",
+        "30:07"
+      ]
+    ],
+    "passing": [
+      [
+        "Drew Mestemaker",
+        "21/35",
+        210,
+        2,
+        0,
+        2,
+        96.1
+      ],
+      [
+        "Cam Ward",
+        "29/44",
+        329,
+        1,
+        1,
+        8,
+        86.3
+      ]
+    ],
+    "receiving": [
+      [
+        "De’Von Achane",
+        4,
+        74,
+        1
+      ],
+      [
+        "George Pickens",
+        5,
+        69,
+        0
+      ],
+      [
+        "Chigoziem Okonkwo",
+        3,
+        30,
+        1
+      ],
+      [
+        "Tyler Warren",
+        5,
+        19,
+        0
+      ],
+      [
+        "Cam Coleman",
+        1,
+        15,
+        0
+      ],
+      [
+        "Ashton Jeanty",
+        2,
+        6,
+        0
+      ],
+      [
+        "Brody Foley",
+        1,
+        -3,
+        0
+      ]
+    ],
+    "source_note": "Week 10 Gamecast shows Oklahoma City at 8–3. The game-by-game record is 7–3 after Tennessee and 8–3 after Tampa Bay. Madden’s turnover totals conflict across panels.",
+    "reference_assets": [
+      "assets/2027/week10/dt-contracts.webp"
+    ]
+  },
+  "week11": {
+    "opponent": "Tampa Bay Buccaneers",
+    "home": false,
+    "score": 41,
+    "opponent_score": 3,
+    "week": 11,
+    "result": "W",
+    "player_of_game": "Drew Mestemaker",
+    "recap": "week11-recap.html",
+    "box_score": "week11-box.html",
+    "quarters": [
+      [
+        "Oklahoma City",
+        3,
+        10,
+        14,
+        14,
+        41
+      ],
+      [
+        "Tampa Bay",
+        3,
+        0,
+        0,
+        0,
+        3
+      ]
+    ],
+    "team_stats": [
+      [
+        "First downs",
+        21,
+        9
+      ],
+      [
+        "Third down",
+        "5/12",
+        "2/12"
+      ],
+      [
+        "Fourth down",
+        "0/0",
+        "0/1"
+      ],
+      [
+        "Plays",
+        62,
+        48
+      ],
+      [
+        "Offensive yards",
+        416,
+        194
+      ],
+      [
+        "Rushing yards",
+        110,
+        79
+      ],
+      [
+        "Displayed passing yards",
+        306,
+        115
+      ],
+      [
+        "Sacks recorded",
+        5,
+        0
+      ],
+      [
+        "Possession",
+        "33:32",
+        "18:28"
+      ]
+    ],
+    "passing": [
+      [
+        "Drew Mestemaker",
+        "29/32",
+        306,
+        3,
+        0,
+        0,
+        137.8
+      ],
+      [
+        "Trinidad Chambliss",
+        "13/28",
+        115,
+        0,
+        1,
+        5,
+        43.0
+      ]
+    ],
+    "receiving": [
+      [
+        "George Pickens",
+        11,
+        150,
+        2
+      ],
+      [
+        "Tyler Warren",
+        9,
+        87,
+        0
+      ],
+      [
+        "Cam Coleman",
+        4,
+        33,
+        1
+      ],
+      [
+        "Nyck Harbor",
+        3,
+        31,
+        0
+      ],
+      [
+        "Terrance Carter Jr.",
+        1,
+        3,
+        0
+      ],
+      [
+        "Ashton Jeanty",
+        1,
+        2,
+        0
+      ]
+    ],
+    "source_note": "The Thanksgiving final graphic shows 7–3. The postgame Gamecast and AFC South standings show 8–3. Turnover totals conflict across panels."
+  }
 }
