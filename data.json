@@ -1,5 +1,5 @@
 {
-  "checkpoint": "2027-10-25 · Oct. 25 acquisitions announced",
+  "checkpoint": "2027-11-07 · Week 9 final",
   "team": "Oklahoma City Bisons",
   "record": {
     "wins": 8,
@@ -465,6 +465,16 @@
   "roster_status": "Projected post-draft personnel; reconciliation pending",
   "original_2027_first_round_pick_holder": "New York Jets",
   "news": [
+    {
+      "date": "2027-11-07",
+      "title": "The Jersey Stayed Clean. The Offense Still Has Work to Do.",
+      "url": "week9-recap.html"
+    },
+    {
+      "date": "2027-10-31",
+      "title": "The Jersey Was Clean. The Message Was Clear.",
+      "url": "week8-recap.html"
+    },
     {
       "date": "2027-10-25",
       "title": "Oklahoma City Won by One. Then It Declared War on the Trenches.",
@@ -1247,9 +1257,9 @@
     "richardson_rushing_td": 1,
     "kicker": null
   },
-  "website_release": "3.6.3",
+  "website_release": "3.6.4",
   "current_regular_season_record": {
-    "wins": 4,
+    "wins": 6,
     "losses": 3
   },
   "confirmed_2027_offseason_transactions": [],
@@ -4431,48 +4441,64 @@
       "score": 17,
       "opponent_score": 16,
       "result": "W"
+    },
+    {
+      "week": 8,
+      "opponent": "New Orleans Saints",
+      "home": false,
+      "score": 40,
+      "opponent_score": 10,
+      "result": "W"
+    },
+    {
+      "week": 9,
+      "opponent": "Carolina Panthers",
+      "home": true,
+      "score": 23,
+      "opponent_score": 17,
+      "result": "W"
     }
   ],
   "afc_south_standings": [
     [
       "Houston",
-      6,
+      7,
+      1,
       0,
-      0,
-      "1.000",
-      "—"
+      ".875",
+      null
     ],
     [
       "Oklahoma City",
-      4,
+      6,
       3,
       0,
-      ".571",
-      2.5
+      ".667",
+      1.5
     ],
     [
       "Tennessee",
       1,
-      5,
+      7,
       0,
-      ".167",
-      5
+      ".125",
+      6
     ],
     [
       "Jacksonville",
-      1,
-      6,
-      0,
-      ".143",
-      5.5
+      null,
+      null,
+      null,
+      null,
+      null
     ]
   ],
   "next_game": {
-    "week": 8,
-    "opponent": "New Orleans Saints",
-    "away": true,
+    "week": 10,
+    "opponent": "Tennessee Titans",
+    "away": false,
     "kickoff": "Sun 1:00 PM",
-    "opponent_record": "3–3"
+    "opponent_record": "1–7"
   },
   "week2": {
     "opponent": "Seattle",
@@ -4953,45 +4979,52 @@
     ]
   ],
   "season_statistics": {
-    "points_for": 153,
-    "points_against": 166,
-    "rush_yards": 1281,
-    "net_pass_yards_displayed": 1041,
-    "offensive_yards": 2322,
+    "points_for": 216,
+    "points_against": 193,
+    "rush_yards": 1688,
+    "net_pass_yards_displayed": 1502,
+    "offensive_yards": 3190,
     "rush": [
       [
         "De'Von Achane",
-        108,
-        722,
-        6.7,
-        3
+        140,
+        896,
+        6.4,
+        5
       ],
       [
         "Ashton Jeanty",
-        73,
-        413,
-        5.7,
+        95,
+        519,
+        5.5,
         2
       ],
       [
         "Abu Sama III",
-        19,
-        114,
-        6.0,
+        31,
+        143,
+        4.6,
         1
       ],
       [
         "Terrance Carter Jr.",
-        5,
-        22,
-        4.4,
-        0
+        7,
+        104,
+        14.9,
+        1
       ],
       [
         "Drew Mestemaker",
-        13,
-        11,
-        0.8,
+        18,
+        18,
+        1.0,
+        0
+      ],
+      [
+        "Sean Tucker",
+        1,
+        9,
+        9.0,
         0
       ],
       [
@@ -5298,11 +5331,11 @@
     ],
     "defense_partial": true,
     "Mestemaker": {
-      "completions": 99,
-      "attempts": 197,
-      "yards": 1106,
-      "TD": 7,
-      "INT": 7,
+      "completions": 137,
+      "attempts": 262,
+      "yards": 1567,
+      "TD": 11,
+      "INT": 9,
       "sacks_through_week4": 12,
       "rating_through_week4": 58.5
     },
@@ -6634,5 +6667,130 @@
       ]
     ],
     "player_of_game": "Drew Mestemaker"
-  }
+  },
+  "week8": {
+    "opponent": "New Orleans Saints",
+    "home": false,
+    "score": 40,
+    "opponent_score": 10,
+    "result": "W",
+    "player_of_game": "De’Von Achane",
+    "recap": "week8-recap.html",
+    "box_score": "week8-box.html",
+    "quarters": [
+      [
+        "Oklahoma City",
+        6,
+        17,
+        3,
+        14,
+        40
+      ],
+      [
+        "New Orleans",
+        7,
+        0,
+        3,
+        0,
+        10
+      ]
+    ],
+    "team_stats": [
+      [
+        "Offensive yards",
+        423,
+        188
+      ],
+      [
+        "Rushing yards",
+        191,
+        85
+      ],
+      [
+        "Passing yards (displayed)",
+        232,
+        103
+      ]
+    ]
+  },
+  "week9": {
+    "opponent": "Carolina Panthers",
+    "home": true,
+    "score": 23,
+    "opponent_score": 17,
+    "result": "W",
+    "player_of_game": "George Pickens",
+    "recap": "week9-recap.html",
+    "box_score": "week9-box.html",
+    "quarters": [
+      [
+        "Carolina",
+        7,
+        3,
+        7,
+        0,
+        17
+      ],
+      [
+        "Oklahoma City",
+        7,
+        10,
+        0,
+        6,
+        23
+      ]
+    ],
+    "team_stats": [
+      [
+        "Offensive yards",
+        445,
+        319
+      ],
+      [
+        "Rushing yards",
+        216,
+        99
+      ],
+      [
+        "Passing yards (displayed)",
+        229,
+        220
+      ]
+    ]
+  },
+  "afc_south_standings_through_week8": [
+    [
+      "Houston",
+      7,
+      0,
+      0,
+      "1.000",
+      null
+    ],
+    [
+      "Oklahoma City",
+      5,
+      3,
+      0,
+      ".625",
+      2.5
+    ],
+    [
+      "Tennessee",
+      1,
+      6,
+      0,
+      ".143",
+      6
+    ],
+    [
+      "Jacksonville",
+      1,
+      7,
+      0,
+      ".125",
+      6.5
+    ]
+  ],
+  "afc_south_standings_note": "Week 9 Jacksonville record awaiting confirmation."
 }
