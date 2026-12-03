@@ -1,9 +1,9 @@
 {
   "team": "Oklahoma City Bisons",
-  "checkpoint": "2027-12-27 · Week 15 final",
-  "website_release": "3.6.9",
+  "checkpoint": "2028-01-02 · Week 16 final",
+  "website_release": "3.7.0",
   "current_regular_season_record": {
-    "wins": 10,
+    "wins": 11,
     "losses": 4
   },
   "schedule_2027": [
@@ -107,7 +107,7 @@
       17,
       "Home",
       "Atlanta Falcons",
-      "Sun 1:00 PM"
+      "Sun, Jan 9 · 1:00 PM"
     ],
     [
       18,
@@ -228,50 +228,58 @@
       "score": 20,
       "opponent_score": 17,
       "result": "W"
+    },
+    {
+      "week": 16,
+      "opponent": "Miami Dolphins",
+      "home": false,
+      "score": 45,
+      "opponent_score": 34,
+      "result": "W"
     }
   ],
   "afc_south_standings": [
     [
       "Oklahoma City",
-      10,
+      11,
       4,
       0,
-      ".714",
+      ".733",
       null
     ],
     [
       "Houston",
       10,
-      4,
+      5,
       0,
-      ".714",
-      null
+      ".667",
+      1
     ],
     [
       "Jacksonville",
-      4,
+      5,
       10,
       0,
-      ".286",
+      ".333",
       6
     ],
     [
       "Tennessee",
       2,
-      12,
+      13,
       0,
-      ".143",
-      8
+      ".133",
+      9
     ]
   ],
-  "afc_south_standings_note": "Week 15 Madden snapshot. Oklahoma City and Houston are both 10–4.",
+  "afc_south_standings_note": "Week 16 Madden standings snapshot.",
   "next_game": {
-    "week": 16,
-    "opponent": "Miami Dolphins",
-    "away": true,
+    "week": 17,
+    "opponent": "Atlanta Falcons",
+    "away": false,
     "kickoff": "Sun 1:00 PM",
-    "date": "2028-01-02",
-    "opponent_record": "11–3"
+    "date": "2028-01-09",
+    "opponent_record": "9–6"
   },
   "week15": {
     "week": 15,
@@ -508,6 +516,11 @@
   },
   "news": [
     {
+      "date": "2028-01-02",
+      "title": "The Big Hogs Get the Ball: Oklahoma City Makes Its Statement in Miami",
+      "url": "week16-recap.html"
+    },
+    {
       "date": "2027-12-30",
       "title": "The Herd Is Home: Byron Murphy II Extended Through 2033",
       "url": "byron-murphy-extension.html"
@@ -550,5 +563,241 @@
       ],
       "url": "byron-murphy-extension.html"
     }
-  ]
+  ],
+  "week16": {
+    "week": 16,
+    "opponent": "Miami Dolphins",
+    "home": false,
+    "score": 45,
+    "opponent_score": 34,
+    "result": "W",
+    "quarters": [
+      [
+        "Oklahoma City",
+        14,
+        10,
+        0,
+        21,
+        45
+      ],
+      [
+        "Miami",
+        14,
+        7,
+        6,
+        7,
+        34
+      ]
+    ],
+    "team_stats": [
+      [
+        "First downs",
+        30,
+        16
+      ],
+      [
+        "Third downs",
+        "8/13",
+        "2/10"
+      ],
+      [
+        "Fourth downs",
+        "1/1",
+        "0/2"
+      ],
+      [
+        "Offensive plays",
+        79,
+        54
+      ],
+      [
+        "Offensive yards (Gamecast)",
+        480,
+        371
+      ],
+      [
+        "Team passing yards (Gamecast)",
+        258,
+        273
+      ],
+      [
+        "Rushing yards",
+        222,
+        98
+      ],
+      [
+        "Red-zone touchdowns/trips",
+        "5/5",
+        "2/2"
+      ],
+      [
+        "Sacks",
+        2,
+        2
+      ],
+      [
+        "Turnovers",
+        2,
+        0
+      ],
+      [
+        "Penalties",
+        "3–25",
+        "5–40"
+      ],
+      [
+        "Possession (Madden display)",
+        "34:34",
+        "17:26"
+      ]
+    ],
+    "passing": [
+      [
+        "Drew Mestemaker",
+        "20/33",
+        283,
+        2,
+        2,
+        2,
+        83.3
+      ],
+      [
+        "Anthony Richardson Sr.",
+        "19/34",
+        273,
+        1,
+        0,
+        2,
+        91.9
+      ]
+    ],
+    "rushing": [
+      [
+        "Ashton Jeanty",
+        17,
+        79,
+        2
+      ],
+      [
+        "De’Von Achane",
+        15,
+        64,
+        0
+      ],
+      [
+        "Abu Sama III",
+        7,
+        56,
+        0
+      ],
+      [
+        "Terrance Carter Jr.",
+        4,
+        24,
+        2
+      ],
+      [
+        "Drew Mestemaker",
+        1,
+        -1,
+        0
+      ],
+      [
+        "Ollie Gordon II",
+        15,
+        90,
+        1
+      ],
+      [
+        "Anthony Richardson Sr.",
+        3,
+        8,
+        1
+      ]
+    ],
+    "receiving": [
+      [
+        "George Pickens",
+        4,
+        92,
+        1
+      ],
+      [
+        "Cam Coleman",
+        6,
+        77,
+        0
+      ],
+      [
+        "Nyck Harbor",
+        5,
+        67,
+        0
+      ],
+      [
+        "Tyler Warren",
+        2,
+        35,
+        0
+      ],
+      [
+        "Ashton Jeanty",
+        2,
+        12,
+        1
+      ],
+      [
+        "De’Von Achane",
+        1,
+        0,
+        0
+      ],
+      [
+        "Rashee Rice",
+        3,
+        127,
+        1
+      ],
+      [
+        "Kayshon Boutte",
+        6,
+        86,
+        0
+      ],
+      [
+        "Jahan Dotson",
+        2,
+        29,
+        0
+      ],
+      [
+        "Trey’Dez Green",
+        4,
+        24,
+        0
+      ],
+      [
+        "Gunnar Helm",
+        1,
+        9,
+        0
+      ],
+      [
+        "Wayne Knight",
+        1,
+        3,
+        0
+      ],
+      [
+        "Ollie Gordon II",
+        2,
+        -5,
+        0
+      ]
+    ],
+    "player_of_game": "Ashton Jeanty",
+    "game_ball": "Oklahoma City offensive line",
+    "recap": "week16-recap.html",
+    "box_score": "week16-box.html"
+  }
 }
