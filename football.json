@@ -508,6 +508,11 @@
   },
   "news": [
     {
+      "date": "2027-12-30",
+      "title": "The Herd Is Home: Byron Murphy II Extended Through 2033",
+      "url": "byron-murphy-extension.html"
+    },
+    {
       "date": "2027-12-29",
       "title": "The Weight of No. 17: Drew Mestemaker and the Future of Oklahoma City",
       "url": "drew-mestemaker-weight-of-17.html"
@@ -521,6 +526,29 @@
       "date": "2027-12-28",
       "title": "Old-School Football, New-School Quarterback",
       "url": "week15-recap.html"
+    }
+  ],
+  "contract_extensions": [
+    {
+      "player": "Byron Murphy II",
+      "position": "DT",
+      "announced_date": "2027-12-30",
+      "extension_years": 5,
+      "start_season": 2029,
+      "end_season": 2033,
+      "base_new_money_usd": 135000000,
+      "fully_guaranteed_new_money_usd": 108000000,
+      "maximum_incentives_usd": 27500000,
+      "maximum_value_usd": 162500000,
+      "annual_base_usd": 27000000,
+      "signing_bonus_usd": 0,
+      "guaranteed_extension_seasons": [
+        2029,
+        2030,
+        2031,
+        2032
+      ],
+      "url": "byron-murphy-extension.html"
     }
   ]
 }
