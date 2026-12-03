@@ -1,5 +1,5 @@
 {
-  "checkpoint": "2027-12-12 · Week 13 final",
+  "checkpoint": "2027-12-19 · Week 14 final",
   "team": "Oklahoma City Bisons",
   "record": {
     "wins": 8,
@@ -465,6 +465,16 @@
   "roster_status": "Projected post-draft personnel; reconciliation pending",
   "original_2027_first_round_pick_holder": "New York Jets",
   "news": [
+    {
+      "date": "2027-12-25",
+      "title": "“That Luong Guy Was Alright”",
+      "url": "that-luong-guy-was-alright.html"
+    },
+    {
+      "date": "2027-12-19",
+      "title": "The Bisons Found the Yards. The Jets Took the Downs.",
+      "url": "week14-recap.html"
+    },
     {
       "date": "2027-12-12",
       "title": "Six Straight: The Bisons Win Ugly, and That Might Be Their Most Encouraging Sign Yet",
@@ -1279,10 +1289,10 @@
     "richardson_rushing_td": 1,
     "kicker": null
   },
-  "website_release": "3.6.6",
+  "website_release": "3.6.7",
   "current_regular_season_record": {
     "wins": 9,
-    "losses": 3
+    "losses": 4
   },
   "confirmed_2027_offseason_transactions": [],
   "reported_2027_trade_agreements": [
@@ -3103,7 +3113,7 @@
       15,
       "Away",
       "Houston Texans",
-      "Mon 8:30 PM"
+      "Mon, Dec 27 · 8:30 PM"
     ],
     [
       16,
@@ -4503,6 +4513,14 @@
       "score": 24,
       "opponent_score": 17,
       "result": "W"
+    },
+    {
+      "week": 14,
+      "opponent": "New York Jets",
+      "home": true,
+      "score": 14,
+      "opponent_score": 20,
+      "result": "L"
     }
   ],
   "afc_south_standings": [
@@ -4540,12 +4558,12 @@
     ]
   ],
   "next_game": {
-    "week": 14,
-    "opponent": "New York Jets",
-    "away": false,
-    "kickoff": "Sun 1:00 PM",
-    "date": "2027-12-19",
-    "opponent_record": "6–6"
+    "week": 15,
+    "opponent": "Houston Texans",
+    "away": true,
+    "kickoff": "Mon 8:30 PM",
+    "date": "2027-12-27",
+    "opponent_record": "10–3"
   },
   "week2": {
     "opponent": "Seattle",
@@ -7121,10 +7139,9 @@
     "source_note": "The Thanksgiving final graphic shows 7–3. The postgame Gamecast and AFC South standings show 8–3. Turnover totals conflict across panels."
   },
   "story_checkpoint": {
-    "date": "2027-12-12",
-    "time": "3:48 PM CST",
-    "location": "Love’s Field executive corridor",
-    "url": "continuity.html#buffalo-week13"
+    "date": "2027-12-25",
+    "location": "Luong residence living room",
+    "url": "continuity.html#christmas-week14"
   },
   "week13": {
     "week": 13,
@@ -7245,5 +7262,158 @@
     "player_of_game": "Ashton Jeanty",
     "recap": "week13-recap.html",
     "box_score": "week13-box.html"
+  },
+  "week14": {
+    "week": 14,
+    "opponent": "New York Jets",
+    "home": true,
+    "score": 14,
+    "opponent_score": 20,
+    "result": "L",
+    "quarters": [
+      [
+        "New York",
+        3,
+        7,
+        7,
+        3,
+        20
+      ],
+      [
+        "Oklahoma City",
+        0,
+        6,
+        0,
+        8,
+        14
+      ]
+    ],
+    "team_stats": [
+      [
+        "Offensive yards",
+        337,
+        394
+      ],
+      [
+        "Passing yards",
+        227,
+        264
+      ],
+      [
+        "Rushing yards",
+        110,
+        130
+      ],
+      [
+        "First downs",
+        14,
+        13
+      ],
+      [
+        "Third downs",
+        "1/12",
+        "3/13"
+      ],
+      [
+        "Fourth downs",
+        "1/1",
+        "0/0"
+      ],
+      [
+        "Red-zone scores/trips",
+        "2/2",
+        "1/1"
+      ],
+      [
+        "Penalties",
+        "4–35",
+        "11–95"
+      ],
+      [
+        "Sacks",
+        4,
+        2
+      ],
+      [
+        "Turnovers",
+        0,
+        0
+      ],
+      [
+        "Possession",
+        "27:23",
+        "32:37"
+      ]
+    ],
+    "passing": [
+      [
+        "Darian Mensah",
+        "14/22",
+        227,
+        1,
+        0,
+        2
+      ],
+      [
+        "Drew Mestemaker",
+        "20/30",
+        264,
+        1,
+        0,
+        4
+      ]
+    ],
+    "rushing_highlights": [
+      [
+        "Braelon Allen",
+        13,
+        69,
+        1
+      ],
+      [
+        "De’Von Achane",
+        13,
+        72,
+        0
+      ],
+      [
+        "Ashton Jeanty",
+        6,
+        30,
+        0
+      ],
+      [
+        "Drew Mestemaker",
+        5,
+        24,
+        0
+      ]
+    ],
+    "receiving_highlights": [
+      [
+        "Kenyon Sadiq",
+        4,
+        113,
+        1,
+        71
+      ],
+      [
+        "Tyler Warren",
+        3,
+        102,
+        1,
+        91
+      ],
+      [
+        "George Pickens",
+        6,
+        81,
+        0,
+        15
+      ]
+    ],
+    "player_of_game": "Kenyon Sadiq",
+    "recap": "week14-recap.html",
+    "box_score": "week14-box.html"
   }
 }

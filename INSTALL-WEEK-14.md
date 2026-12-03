@@ -1,0 +1,1 @@
+Apply at the GitHub Pages repo root after the Week 13 Buffalo patch. Keep the existing assets tree. The two Mercer pieces are linked from the homepage and continuity; the family and staff scenes are recorded only in continuity. The Houston date follows the supplied Christmas feature and Monday-night schedule.
