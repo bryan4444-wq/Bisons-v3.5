@@ -1,5 +1,5 @@
 {
-  "checkpoint": "2027-12-19 · Week 14 final",
+  "checkpoint": "2027-12-27 · Week 15 final",
   "team": "Oklahoma City Bisons",
   "record": {
     "wins": 8,
@@ -465,6 +465,21 @@
   "roster_status": "Projected post-draft personnel; reconciliation pending",
   "original_2027_first_round_pick_holder": "New York Jets",
   "news": [
+    {
+      "date": "2027-12-29",
+      "title": "The Weight of No. 17: Drew Mestemaker and the Future of Oklahoma City",
+      "url": "drew-mestemaker-weight-of-17.html"
+    },
+    {
+      "date": "2027-12-29",
+      "title": "\"I Think Everybody Won\": Anthony Richardson Opens Up About His Departure, Miami Resurgence and Oklahoma City's New Quarterback",
+      "url": "miami-preview.html"
+    },
+    {
+      "date": "2027-12-28",
+      "title": "Old-School Football, New-School Quarterback",
+      "url": "week15-recap.html"
+    },
     {
       "date": "2027-12-25",
       "title": "“That Luong Guy Was Alright”",
@@ -1289,9 +1304,9 @@
     "richardson_rushing_td": 1,
     "kicker": null
   },
-  "website_release": "3.6.7",
+  "website_release": "3.6.9",
   "current_regular_season_record": {
-    "wins": 9,
+    "wins": 10,
     "losses": 4
   },
   "confirmed_2027_offseason_transactions": [],
@@ -3119,7 +3134,7 @@
       16,
       "Away",
       "Miami Dolphins",
-      "Sun 1:00 PM"
+      "Sun, Jan 2 · 1:00 PM"
     ],
     [
       17,
@@ -4521,49 +4536,57 @@
       "score": 14,
       "opponent_score": 20,
       "result": "L"
+    },
+    {
+      "week": 15,
+      "opponent": "Houston Texans",
+      "home": false,
+      "score": 20,
+      "opponent_score": 17,
+      "result": "W"
     }
   ],
   "afc_south_standings": [
     [
-      "Houston",
-      9,
-      2,
+      "Oklahoma City",
+      10,
+      4,
       0,
-      ".818",
+      ".714",
       null
     ],
     [
-      "Oklahoma City",
-      8,
-      3,
+      "Houston",
+      10,
+      4,
       0,
-      ".727",
-      1
+      ".714",
+      null
     ],
     [
       "Jacksonville",
-      3,
-      9,
+      4,
+      10,
       0,
-      ".250",
-      6.5
+      ".286",
+      6
     ],
     [
       "Tennessee",
       2,
-      9,
+      12,
       0,
-      ".182",
-      7
+      ".143",
+      8
     ]
   ],
   "next_game": {
-    "week": 15,
-    "opponent": "Houston Texans",
+    "week": 16,
+    "opponent": "Miami Dolphins",
     "away": true,
-    "kickoff": "Mon 8:30 PM",
-    "date": "2027-12-27",
-    "opponent_record": "10–3"
+    "kickoff": "Sun 1:00 PM",
+    "date": "2028-01-02",
+    "opponent_record": "11–3"
   },
   "week2": {
     "opponent": "Seattle",
@@ -6858,7 +6881,7 @@
       6.5
     ]
   ],
-  "afc_south_standings_note": "Historical standings snapshot through Week 11. Week 13 division standings are unavailable in the supplied screenshots.",
+  "afc_south_standings_note": "Week 15 Madden snapshot. Oklahoma City and Houston are both 10–4.",
   "week10": {
     "opponent": "Tennessee Titans",
     "home": true,
@@ -7139,9 +7162,9 @@
     "source_note": "The Thanksgiving final graphic shows 7–3. The postgame Gamecast and AFC South standings show 8–3. Turnover totals conflict across panels."
   },
   "story_checkpoint": {
-    "date": "2027-12-25",
-    "location": "Luong residence living room",
-    "url": "continuity.html#christmas-week14"
+    "date": "2027-12-29",
+    "time": "8:23 AM CST",
+    "url": "continuity.html#miami-week16-press"
   },
   "week13": {
     "week": 13,
@@ -7415,5 +7438,238 @@
     "player_of_game": "Kenyon Sadiq",
     "recap": "week14-recap.html",
     "box_score": "week14-box.html"
+  },
+  "week15": {
+    "week": 15,
+    "opponent": "Houston Texans",
+    "home": false,
+    "score": 20,
+    "opponent_score": 17,
+    "result": "W",
+    "quarters": [
+      [
+        "Oklahoma City",
+        6,
+        6,
+        0,
+        8,
+        20
+      ],
+      [
+        "Houston",
+        3,
+        7,
+        7,
+        0,
+        17
+      ]
+    ],
+    "team_stats": [
+      [
+        "First downs",
+        20,
+        17
+      ],
+      [
+        "Third downs",
+        "4/12",
+        "5/14"
+      ],
+      [
+        "Fourth downs",
+        "0/1",
+        "1/1"
+      ],
+      [
+        "Plays",
+        66,
+        56
+      ],
+      [
+        "Offensive yards",
+        431,
+        401
+      ],
+      [
+        "Passing yards",
+        278,
+        267
+      ],
+      [
+        "Rushing yards",
+        153,
+        134
+      ],
+      [
+        "Red-zone scores/trips",
+        "2/2",
+        "1/2"
+      ],
+      [
+        "Penalties",
+        "3–30",
+        "6–45"
+      ],
+      [
+        "Sacks",
+        2,
+        5
+      ],
+      [
+        "Turnovers",
+        0,
+        0
+      ],
+      [
+        "Possession",
+        "32:56",
+        "27:04"
+      ]
+    ],
+    "passing": [
+      [
+        "Drew Mestemaker",
+        "23/33",
+        278,
+        1,
+        0,
+        5
+      ],
+      [
+        "C.J. Stroud",
+        "22/32",
+        267,
+        2,
+        0,
+        2
+      ]
+    ],
+    "rushing_highlights": [
+      [
+        "De’Von Achane",
+        19,
+        96,
+        1
+      ],
+      [
+        "Ashton Jeanty",
+        7,
+        52,
+        1
+      ],
+      [
+        "Drew Mestemaker",
+        2,
+        5,
+        0
+      ],
+      [
+        "Woody Marks",
+        15,
+        123,
+        0
+      ],
+      [
+        "C.J. Stroud",
+        4,
+        11,
+        0
+      ],
+      [
+        "J.K. Dobbins",
+        3,
+        0,
+        0
+      ]
+    ],
+    "receiving_highlights": [
+      [
+        "George Pickens",
+        6,
+        84,
+        0
+      ],
+      [
+        "Isaac TeSlaa",
+        4,
+        65,
+        1
+      ],
+      [
+        "Cam Coleman",
+        4,
+        58,
+        0
+      ],
+      [
+        "Tyler Warren",
+        3,
+        38,
+        0
+      ],
+      [
+        "De’Von Achane",
+        3,
+        21,
+        0
+      ],
+      [
+        "Chigoziem Okonkwo",
+        3,
+        12,
+        0
+      ],
+      [
+        "Dalton Schultz",
+        4,
+        102,
+        1
+      ],
+      [
+        "Nico Collins",
+        5,
+        63,
+        0
+      ],
+      [
+        "Tank Dell",
+        4,
+        47,
+        0
+      ],
+      [
+        "Lewis Bond",
+        1,
+        16,
+        0
+      ],
+      [
+        "Jayden Higgins",
+        2,
+        15,
+        1
+      ],
+      [
+        "Tanner Arkin",
+        1,
+        13,
+        0
+      ],
+      [
+        "J.K. Dobbins",
+        2,
+        10,
+        0
+      ],
+      [
+        "Woody Marks",
+        3,
+        1,
+        0
+      ]
+    ],
+    "player_of_game": "Drew Mestemaker",
+    "recap": "week15-recap.html",
+    "box_score": "week15-box.html"
   }
 }
