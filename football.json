@@ -279,7 +279,8 @@
     "away": false,
     "kickoff": "Sun 1:00 PM",
     "date": "2028-01-09",
-    "opponent_record": "9–6"
+    "opponent_record": "9–6",
+    "first_round_bye_with_win": true
   },
   "week15": {
     "week": 15,
@@ -515,6 +516,11 @@
     "box_score": "week15-box.html"
   },
   "news": [
+    {
+      "date": "2028-01-09",
+      "title": "Six Breakfasts, 21 Cornhole Points and One More Home Game",
+      "url": "week17-fan-walk.html"
+    },
     {
       "date": "2028-01-02",
       "title": "The Big Hogs Get the Ball: Oklahoma City Makes Its Statement in Miami",
@@ -799,5 +805,13 @@
     "game_ball": "Oklahoma City offensive line",
     "recap": "week16-recap.html",
     "box_score": "week16-box.html"
-  }
+  },
+  "staff_updates": [
+    {
+      "date": "2028-01-07",
+      "name": "Andy Collins",
+      "role": "Director of Logistics",
+      "status": "permanent"
+    }
+  ]
 }
