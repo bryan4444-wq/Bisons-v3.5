@@ -1,9 +1,9 @@
 {
   "team": "Oklahoma City Bisons",
-  "checkpoint": "2028-01-02 · Week 16 final",
+  "checkpoint": "2028-01-21 · AFC Divisional Round preview",
   "website_release": "3.7.0",
   "current_regular_season_record": {
-    "wins": 11,
+    "wins": 13,
     "losses": 4
   },
   "schedule_2027": [
@@ -236,6 +236,14 @@
       "score": 45,
       "opponent_score": 34,
       "result": "W"
+    },
+    {
+      "week": 17,
+      "opponent": "Atlanta Falcons",
+      "home": true,
+      "score": 30,
+      "opponent_score": 18,
+      "result": "W"
     }
   ],
   "afc_south_standings": [
@@ -272,15 +280,17 @@
       9
     ]
   ],
-  "afc_south_standings_note": "Week 16 Madden standings snapshot.",
+  "afc_south_standings_note": "Standings snapshot through Week 16. Oklahoma City finished 13–4 and won the AFC South.",
   "next_game": {
-    "week": 17,
-    "opponent": "Atlanta Falcons",
+    "round": "AFC Divisional Round",
+    "opponent": "Houston Texans",
     "away": false,
-    "kickoff": "Sun 1:00 PM",
-    "date": "2028-01-09",
-    "opponent_record": "9–6",
-    "first_round_bye_with_win": true
+    "kickoff": "Sun 3:05 PM CST",
+    "date": "2028-01-30",
+    "opponent_record": "11–6",
+    "venue": "Love’s Field",
+    "network": "CBS",
+    "url": "divisional-texans-preview.html"
   },
   "week15": {
     "week": 15,
@@ -516,6 +526,11 @@
     "box_score": "week15-box.html"
   },
   "news": [
+    {
+      "date": "2028-01-21",
+      "title": "A Third Meeting, With January on the Line",
+      "url": "divisional-texans-preview.html"
+    },
     {
       "date": "2028-01-09",
       "title": "Six Breakfasts, 21 Cornhole Points and One More Home Game",
@@ -813,5 +828,6 @@
       "role": "Director of Logistics",
       "status": "permanent"
     }
-  ]
+  ],
+  "playoff_seed": 1
 }
