@@ -1,6 +1,6 @@
 {
   "team": "Oklahoma City Bisons",
-  "checkpoint": "2028-01-21 · AFC Divisional Round preview",
+  "checkpoint": "2028-01-30 · AFC Divisional Round final",
   "website_release": "3.7.0",
   "current_regular_season_record": {
     "wins": 13,
@@ -249,48 +249,44 @@
   "afc_south_standings": [
     [
       "Oklahoma City",
-      11,
+      13,
       4,
       0,
-      ".733",
-      null
+      ".765",
+      0
     ],
     [
       "Houston",
-      10,
-      5,
+      11,
+      6,
       0,
-      ".667",
-      1
+      ".647",
+      2
     ],
     [
       "Jacksonville",
-      5,
+      7,
       10,
       0,
-      ".333",
+      ".412",
       6
     ],
     [
       "Tennessee",
-      2,
-      13,
+      3,
+      14,
       0,
-      ".133",
-      9
+      ".176",
+      10
     ]
   ],
-  "afc_south_standings_note": "Standings snapshot through Week 16. Oklahoma City finished 13–4 and won the AFC South.",
+  "afc_south_standings_note": "Final 2027 regular-season standings.",
   "next_game": {
-    "round": "AFC Divisional Round",
-    "opponent": "Houston Texans",
+    "round": "AFC Championship",
+    "opponent": "Cincinnati Bengals",
     "away": false,
-    "kickoff": "Sun 3:05 PM CST",
-    "date": "2028-01-30",
-    "opponent_record": "11–6",
-    "venue": "Love’s Field",
-    "network": "CBS",
-    "url": "divisional-texans-preview.html"
+    "opponent_record": "10–7",
+    "venue": "Love’s Field"
   },
   "week15": {
     "week": 15,
@@ -526,6 +522,11 @@
     "box_score": "week15-box.html"
   },
   "news": [
+    {
+      "date": "2028-01-30",
+      "title": "Bisons beat Texans 37–10, advance to AFC Championship",
+      "url": "divisional-texans-final.html"
+    },
     {
       "date": "2028-01-21",
       "title": "A Third Meeting, With January on the Line",
@@ -829,5 +830,32 @@
       "status": "permanent"
     }
   ],
-  "playoff_seed": 1
+  "playoff_seed": 1,
+  "postseason_results": [
+    {
+      "round": "AFC Divisional Round",
+      "date": "2028-01-30",
+      "opponent": "Houston Texans",
+      "home": true,
+      "score": 37,
+      "opponent_score": 10,
+      "result": "W",
+      "url": "divisional-texans-final.html",
+      "quarter_scores": {
+        "oklahoma_city": [
+          3,
+          3,
+          13,
+          18
+        ],
+        "houston": [
+          7,
+          0,
+          3,
+          0
+        ]
+      },
+      "player_of_game": "Drew Mestemaker"
+    }
+  ]
 }
