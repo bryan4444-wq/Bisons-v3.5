@@ -862,5 +862,25 @@
       },
       "player_of_game": "Drew Mestemaker"
     }
-  ]
+  ],
+  "season_preview_2028": {
+    "title": "The Herd Reloaded",
+    "url": "2028-season-preview.html",
+    "team_rating": 91,
+    "offense_rating": 91,
+    "defense_rating": 92,
+    "cap_space_usd": 89990000,
+    "preseason_record": {
+      "wins": 1,
+      "losses": 2
+    },
+    "opener": {
+      "week": 1,
+      "opponent": "Kansas City Chiefs",
+      "home": true,
+      "venue": "Love’s Field",
+      "day": "Thursday",
+      "network": "NBC"
+    }
+  }
 }
